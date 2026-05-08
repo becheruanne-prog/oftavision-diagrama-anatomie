@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conjunctivită — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar"><div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 17 — Conjunctivită</strong></div></div>
+  <div class="hero"><div><div class="eyebrow">Planșa 17 · Tier 2</div><h1>Conjunctivită · <em>3 forme</em></h1></div><div></div>
+    <div><div class="plate-no">FIG. XVII</div><div class="lede">Bacteriană, virală, alergică — diferențiere clinică.</div></div></div>
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Vedere frontală · 3 cazuri</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs><radialGradient id="iris-c"><stop offset="0%" stop-color="#3a6a98"/><stop offset="100%" stop-color="#16306b"/></radialGradient></defs>
+        <g font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#16306b" text-anchor="middle">
+          <text x="180" y="125">Bacteriană</text><text x="500" y="125">Virală</text><text x="820" y="125">Alergică</text>
+        </g>
+        <!-- Bacterial: yellow-green discharge, both eyes start one then both -->
+        <g transform="translate(40,150)">
+          <ellipse cx="140" cy="150" rx="130" ry="80" fill="#fbfcff" stroke="#3d4868"/>
+          <!-- conjunctiva red -->
+          <ellipse cx="140" cy="150" rx="125" ry="75" fill="#e8806a" opacity="0.55"/>
+          <!-- iris/pupil -->
+          <ellipse cx="140" cy="150" rx="45" ry="50" fill="url(#iris-c)"/>
+          <circle cx="140" cy="150" r="14" fill="#0a0a0a"/>
+          <circle cx="135" cy="144" r="3" fill="#fbfcff"/>
+          <!-- vessels engorged -->
+          <g stroke="#a83838" stroke-width="0.7" fill="none" opacity="0.85">
+            <path d="M 30,140 Q 60,135 95,140"/><path d="M 30,160 Q 60,165 95,160"/>
+            <path d="M 250,140 Q 220,135 185,140"/><path d="M 250,160 Q 220,165 185,160"/>
+          </g>
+          <!-- yellow-green discharge crust -->
+          <g fill="#d4c468" stroke="#a89048"><ellipse cx="50" cy="190" rx="14" ry="5"/><ellipse cx="220" cy="195" rx="16" ry="5"/></g>
+          <text x="140" y="270" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">secreție mucopurulentă · pleoape lipite dimineața</text>
+        </g>
+        <!-- Viral: watery, follicular, often unilateral first -->
+        <g transform="translate(360,150)">
+          <ellipse cx="140" cy="150" rx="130" ry="80" fill="#fbfcff" stroke="#3d4868"/>
+          <ellipse cx="140" cy="150" rx="125" ry="75" fill="#e8806a" opacity="0.4"/>
+          <ellipse cx="140" cy="150" rx="45" ry="50" fill="url(#iris-c)"/>
+          <circle cx="140" cy="150" r="14" fill="#0a0a0a"/>
+          <circle cx="135" cy="144" r="3" fill="#fbfcff"/>
+          <g stroke="#c45a48" stroke-width="0.6" fill="none" opacity="0.85">
+            <path d="M 30,135 Q 60,140 95,140"/><path d="M 30,165 Q 60,160 95,160"/>
+            <path d="M 250,135 Q 220,140 185,140"/><path d="M 250,165 Q 220,160 185,160"/>
+          </g>
+          <!-- Follicles: small bumps on lower lid -->
+          <g fill="#fdf6e3" stroke="#a87a3a" stroke-width="0.4">
+            <circle cx="80" cy="220" r="3"/><circle cx="100" cy="223" r="3"/><circle cx="120" cy="225" r="3"/><circle cx="140" cy="226" r="3"/><circle cx="160" cy="225" r="3"/><circle cx="180" cy="223" r="3"/><circle cx="200" cy="220" r="3"/>
+          </g>
+          <!-- watery tear -->
+          <path d="M 60,210 Q 65,225 70,240" stroke="#5a86b8" stroke-width="1.5" fill="none"/>
+          <text x="140" y="270" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">secreție apoasă · foliculi · adenopatie</text>
+        </g>
+        <!-- Allergic: itchy, watery, papillae, both eyes -->
+        <g transform="translate(680,150)">
+          <ellipse cx="140" cy="150" rx="130" ry="80" fill="#fbfcff" stroke="#3d4868"/>
+          <ellipse cx="140" cy="150" rx="125" ry="75" fill="#f4d4cc" opacity="0.6"/>
+          <ellipse cx="140" cy="150" rx="45" ry="50" fill="url(#iris-c)"/>
+          <circle cx="140" cy="150" r="14" fill="#0a0a0a"/>
+          <circle cx="135" cy="144" r="3" fill="#fbfcff"/>
+          <!-- chemosis bulge -->
+          <ellipse cx="140" cy="150" rx="125" ry="78" fill="none" stroke="#3ba3c7" stroke-width="2" opacity="0.6"/>
+          <g stroke="#c45a48" stroke-width="0.6" fill="none" opacity="0.7">
+            <path d="M 30,140 Q 60,138 95,142"/><path d="M 250,140 Q 220,138 185,142"/>
+          </g>
+          <!-- papillae cobblestone (small grid bumps) -->
+          <g fill="#e8806a" stroke="#a83838" stroke-width="0.4">
+            <rect x="80" y="80" width="6" height="6" rx="1"/><rect x="92" y="80" width="6" height="6" rx="1"/><rect x="104" y="80" width="6" height="6" rx="1"/><rect x="116" y="80" width="6" height="6" rx="1"/><rect x="170" y="80" width="6" height="6" rx="1"/><rect x="182" y="80" width="6" height="6" rx="1"/><rect x="194" y="80" width="6" height="6" rx="1"/>
+          </g>
+          <text x="140" y="270" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">prurit · chemosis · bilateral · sezonier</text>
+        </g>
+        <!-- Treatment row -->
+        <g transform="translate(40,510)" font-family="Manrope" font-size="11" fill="#16306b">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13">Tratament</text>
+          <text x="0" y="40">Bacteriană:</text><text x="120" y="40" fill="#7984a3">colir antibiotic 5–7 zile</text>
+          <text x="0" y="65">Virală:</text><text x="120" y="65" fill="#7984a3">lubrefiante · igienă · auto-limitată</text>
+          <text x="0" y="90">Alergică:</text><text x="120" y="90" fill="#7984a3">antihistaminice topice · cromoglicat</text>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">17</span><span>Conjunctivită</span></div>
+      <div class="scale-bar"><span>1:1</span><span class="bar"></span></div>
+    </div>
+    <aside class="panel"><div class="panel-head"><div class="label">Formă</div><div class="index" id="indexNum">— / 03</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div></aside>
+  </div>
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Contagioasă</div><div class="v">Bact. + virală</div></div>
+    <div class="meta-cell"><div class="k">Durată</div><div class="v">5–14 zile</div></div>
+    <div class="meta-cell"><div class="k">Igienă</div><div class="v">Spălat mâini · prosop separat</div></div>
+    <div class="meta-cell"><div class="k">Alarmă</div><div class="v">Durere intensă · scădere vedere</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'bact', name:'Conjunctivită bacteriană', latin:'Conjunctivitis bacterialis', x:180, y:330, tags:['galben-verde','contagios'],
+      desc:'<strong>Secreție mucopurulentă</strong> abundentă, pleoape lipite dimineața. Cauze: stafilococ, streptococ, H. influenzae.', stats:[['Tratament','Antibiotic topic'],['Durată','5–7 zile']] },
+    { id:'vir', name:'Conjunctivită virală', latin:'Conjunctivitis viralis', x:500, y:330, tags:['apos','foliculi'],
+      desc:'<strong>Lăcrimare apoasă</strong>, foliculi pe conjunctiva tarsală, deseori cu adenopatie preauriculară. Cauză: adenovirus.', stats:[['Auto-limitat','Da'],['Tratament','Suportiv']] },
+    { id:'alrg', name:'Conjunctivită alergică', latin:'Conjunctivitis allergica', x:820, y:330, tags:['prurit','sezonier'],
+      desc:'<strong>Prurit dominant</strong>, chemosis (umflătură geloasă), bilateral, recurent sezonier. Răspunde la antihistaminice.', stats:[['Mediator','Histamină'],['Bilateral','Da']] }
+  ],
+  related: [{label:'Anatomia ochiului',href:'eye-sagittal.html'}]
+});
+</script>
+</body></html>

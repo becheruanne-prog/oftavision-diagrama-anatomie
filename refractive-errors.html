@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erori de refracție — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 15 — Erori refracție</strong></div>
+  </div>
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 15 · Tier 2</div><h1>Erori de <em>refracție</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. XV</div><div class="lede">Cum focalizează ochiul — emetropie, miopie, hipermetropie, astigmatism.</div></div>
+  </div>
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Optică · 4 cazuri</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="ger"><stop offset="0%" stop-color="#fbfcff"/><stop offset="100%" stop-color="#a8b8d2"/></radialGradient>
+        </defs>
+        <!-- 4 eye optical diagrams stacked 2x2 -->
+        <!-- Emmetropia -->
+        <g transform="translate(40,140)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#16306b">Emetropie · normal</text>
+          <ellipse cx="220" cy="100" rx="120" ry="90" fill="url(#ger)" stroke="#3d4868"/>
+          <path d="M 100,100 Q 90,75 105,55 L 115,60 Q 100,80 100,100 Q 100,120 115,140 L 105,145 Q 90,125 100,100 Z" fill="#d8edf4" stroke="#3a7a92"/>
+          <ellipse cx="180" cy="100" rx="20" ry="32" fill="#e8f4fb" stroke="#4a8aa8"/>
+          <!-- rays -->
+          <g stroke="#1d4ed8" stroke-width="0.7" fill="none">
+            <path d="M 0,70 L 160,80 Q 200,90 320,180"/>
+            <path d="M 0,100 L 160,100 Q 200,100 320,180"/>
+            <path d="M 0,130 L 160,120 Q 200,110 320,180"/>
+          </g>
+          <circle cx="320" cy="180" r="4" fill="#1d4ed8"/>
+          <text x="350" y="184" font-family="Manrope" font-size="10" fill="#16306b">retină</text>
+        </g>
+        <!-- Myopia -->
+        <g transform="translate(540,140)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#16306b">Miopie · vede prost departe</text>
+          <ellipse cx="240" cy="100" rx="140" ry="90" fill="url(#ger)" stroke="#3d4868"/>
+          <path d="M 100,100 Q 90,75 105,55 L 115,60 Q 100,80 100,100 Q 100,120 115,140 L 105,145 Q 90,125 100,100 Z" fill="#d8edf4" stroke="#3a7a92"/>
+          <ellipse cx="180" cy="100" rx="20" ry="32" fill="#e8f4fb" stroke="#4a8aa8"/>
+          <g stroke="#a83838" stroke-width="0.7" fill="none">
+            <path d="M 0,70 L 160,80 Q 200,90 260,150"/>
+            <path d="M 0,100 L 160,100 Q 200,100 260,150"/>
+            <path d="M 0,130 L 160,120 Q 200,110 260,150"/>
+          </g>
+          <circle cx="260" cy="150" r="4" fill="#a83838"/>
+          <text x="265" y="180" font-family="Manrope" font-size="10" fill="#a83838">focus în fața retinei</text>
+        </g>
+        <!-- Hyperopia -->
+        <g transform="translate(40,400)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#16306b">Hipermetropie · vede prost aproape</text>
+          <ellipse cx="200" cy="100" rx="100" ry="90" fill="url(#ger)" stroke="#3d4868"/>
+          <path d="M 100,100 Q 90,75 105,55 L 115,60 Q 100,80 100,100 Q 100,120 115,140 L 105,145 Q 90,125 100,100 Z" fill="#d8edf4" stroke="#3a7a92"/>
+          <ellipse cx="180" cy="100" rx="20" ry="32" fill="#e8f4fb" stroke="#4a8aa8"/>
+          <g stroke="#a83838" stroke-width="0.7" fill="none">
+            <path d="M 0,70 L 160,80 Q 200,90 360,180"/>
+            <path d="M 0,100 L 160,100 Q 200,100 360,180"/>
+            <path d="M 0,130 L 160,120 Q 200,110 360,180"/>
+          </g>
+          <circle cx="300" cy="170" r="4" fill="none" stroke="#3d4868" stroke-width="1"/>
+          <text x="305" y="195" font-family="Manrope" font-size="10" fill="#a83838">focus în spatele retinei</text>
+        </g>
+        <!-- Astigmatism -->
+        <g transform="translate(540,400)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#16306b">Astigmatism · două focare</text>
+          <ellipse cx="220" cy="100" rx="120" ry="90" fill="url(#ger)" stroke="#3d4868"/>
+          <!-- Toric cornea -->
+          <path d="M 100,100 Q 80,72 110,50 L 122,58 Q 95,80 95,100 Q 95,120 122,140 L 110,148 Q 80,128 100,100 Z" fill="#f0d4cc" stroke="#a83838"/>
+          <ellipse cx="180" cy="100" rx="20" ry="32" fill="#e8f4fb" stroke="#4a8aa8"/>
+          <g stroke="#a83838" stroke-width="0.7" fill="none">
+            <path d="M 0,70 L 160,80 Q 200,90 280,160"/>
+            <path d="M 0,130 L 160,120 Q 200,110 280,160"/>
+          </g>
+          <g stroke="#3ba3c7" stroke-width="0.7" fill="none">
+            <path d="M 0,80 L 160,90 Q 200,100 320,170"/>
+            <path d="M 0,120 L 160,110 Q 200,100 320,170"/>
+          </g>
+          <circle cx="280" cy="160" r="3" fill="#a83838"/>
+          <circle cx="320" cy="170" r="3" fill="#3ba3c7"/>
+          <text x="350" y="180" font-family="Manrope" font-size="10" fill="#16306b">2 focare</text>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">15</span><span>Erori refractive</span></div>
+      <div class="scale-bar"><span>10 mm</span><span class="bar"></span></div>
+    </div>
+    <aside class="panel">
+      <div class="panel-head"><div class="label">Caz</div><div class="index" id="indexNum">— / 04</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div>
+    </aside>
+  </div>
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Corecție</div><div class="v">Ochelari · LC · LASIK · ICL</div></div>
+    <div class="meta-cell"><div class="k">Diopter (D)</div><div class="v">Unitate de putere</div></div>
+    <div class="meta-cell"><div class="k">Astigmatism</div><div class="v">2 axe principale</div></div>
+    <div class="meta-cell"><div class="k">Apariție</div><div class="v">8–25 ani · stabil 30+</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'em', name:'Emetropie', latin:'Emmetropia', x:280, y:240, tags:['normal','focus pe retină'],
+      desc:'Razele paralele <strong>se focalizează exact pe retină</strong> — vedere clară fără corecție.', stats:[['Putere','+60 D total'],['Corecție','0']] },
+    { id:'my', name:'Miopie', latin:'Myopia', x:740, y:240, tags:['ax lung','vede aproape'],
+      desc:'Ochi <strong>prea lung sau cornee prea curbată</strong> — focus în fața retinei. Corecție: lentile divergente (-).', stats:[['Tip','-D'],['Corecție','LASIK · ICL']] },
+    { id:'hy', name:'Hipermetropie', latin:'Hyperopia', x:280, y:530, tags:['ax scurt','vede departe'],
+      desc:'Ochi <strong>prea scurt</strong> — focus teoretic în spatele retinei. Necesită acomodare constantă, oboseală.', stats:[['Tip','+D'],['Corecție','LASIK · IOL']] },
+    { id:'ast', name:'Astigmatism', latin:'Astigmatismus', x:740, y:530, tags:['cornee torică','2 focare'],
+      desc:'Cornee cu <strong>curburi diferite pe cele două axe</strong> — imagine distorsionată. Corecție cu lentile cilindrice.', stats:[['Tip','Cilindru'],['Corecție','Toric IOL · LASIK']] }
+  ],
+  related: [{label:'Cristalin · IOL toric',href:'iol.html'},{label:'Anatomia ochiului',href:'eye-sagittal.html'}]
+});
+</script>
+</body></html>

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cristalinul — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 03 — Cristalin</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 03 · Tier 1</div><h1>Cristalinul · <em>cataracta</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. III</div><div class="lede">Lentila biconvexă a ochiului — structură, acomodare și opacifierea care duce la cataractă.</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Mărire 8× · Sagital</span></div>
+
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="lens-cap" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+            <stop offset="60%" stop-color="#d4e9f2" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#7fb6cf" stop-opacity="0.95"/>
+          </radialGradient>
+          <radialGradient id="lens-cortex" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#f0f8fc" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#a8d0e0" stop-opacity="0.85"/>
+          </radialGradient>
+          <radialGradient id="lens-nuc" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#e0eef6"/>
+            <stop offset="100%" stop-color="#7aa8c8"/>
+          </radialGradient>
+        </defs>
+
+        <!-- Background ciliary structure (light hint) -->
+        <g opacity="0.35" stroke="#3d4868" stroke-width="0.8" fill="none">
+          <path d="M 200,180 Q 280,200 350,230"/>
+          <path d="M 200,520 Q 280,500 350,470"/>
+        </g>
+        <!-- Ciliary body stubs -->
+        <g fill="#5a6a8a" stroke="#2a3a5e" stroke-width="0.6" opacity="0.7">
+          <path d="M 220,180 L 290,210 L 320,235 L 280,230 Q 240,210 220,180 Z"/>
+          <path d="M 220,520 L 290,490 L 320,465 L 280,470 Q 240,490 220,520 Z"/>
+        </g>
+
+        <!-- Zonule fibers (suspensory ligaments — top) -->
+        <g stroke="#7984a3" stroke-width="0.8" opacity="0.85">
+          <line x1="320" y1="232" x2="490" y2="265"/>
+          <line x1="335" y1="240" x2="495" y2="275"/>
+          <line x1="350" y1="250" x2="500" y2="285"/>
+          <line x1="365" y1="260" x2="510" y2="295"/>
+          <line x1="380" y1="270" x2="520" y2="305"/>
+          <line x1="395" y1="280" x2="535" y2="315"/>
+          <line x1="320" y1="468" x2="490" y2="435"/>
+          <line x1="335" y1="460" x2="495" y2="425"/>
+          <line x1="350" y1="450" x2="500" y2="415"/>
+          <line x1="365" y1="440" x2="510" y2="405"/>
+          <line x1="380" y1="430" x2="520" y2="395"/>
+          <line x1="395" y1="420" x2="535" y2="385"/>
+        </g>
+
+        <!-- Lens capsule (outer) -->
+        <ellipse cx="540" cy="350" rx="180" ry="220" fill="url(#lens-cap)" stroke="#3a7a92" stroke-width="2"/>
+        <!-- Cortex -->
+        <ellipse cx="540" cy="350" rx="155" ry="195" fill="url(#lens-cortex)" stroke="#5a8aa8" stroke-width="0.6" opacity="0.85"/>
+        <!-- Nucleus -->
+        <ellipse cx="540" cy="350" rx="100" ry="140" fill="url(#lens-nuc)" stroke="#5a8aa8" stroke-width="0.8" opacity="0.95"/>
+        <!-- Embryonic nucleus -->
+        <ellipse cx="540" cy="350" rx="40" ry="60" fill="none" stroke="#3a6a98" stroke-width="0.6" opacity="0.6"/>
+
+        <!-- Lens fibers (concentric) -->
+        <g fill="none" stroke="#5a8aa8" stroke-width="0.4" opacity="0.4">
+          <ellipse cx="540" cy="350" rx="170" ry="210"/>
+          <ellipse cx="540" cy="350" rx="140" ry="180"/>
+          <ellipse cx="540" cy="350" rx="120" ry="160"/>
+          <ellipse cx="540" cy="350" rx="80"  ry="120"/>
+          <ellipse cx="540" cy="350" rx="60"  ry="100"/>
+        </g>
+
+        <!-- Y suture (anterior) -->
+        <g stroke="#5a8aa8" stroke-width="1" fill="none" opacity="0.6">
+          <line x1="540" y1="350" x2="540" y2="220"/>
+          <line x1="540" y1="350" x2="430" y2="420"/>
+          <line x1="540" y1="350" x2="650" y2="420"/>
+        </g>
+
+        <!-- Highlights -->
+        <ellipse cx="500" cy="280" rx="20" ry="40" fill="white" opacity="0.55"/>
+        <ellipse cx="490" cy="260" rx="8" ry="18" fill="white" opacity="0.8"/>
+
+        <!-- Light path arrows -->
+        <g opacity="0.55" stroke="#1d4ed8" stroke-width="0.8" fill="none">
+          <path d="M 200,300 L 360,310" marker-end="url(#arr)"/>
+          <path d="M 200,350 L 360,350"/>
+          <path d="M 200,400 L 360,390"/>
+        </g>
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0,0 L 10,5 L 0,10 z" fill="#1d4ed8"/>
+          </marker>
+        </defs>
+        <g stroke="#1d4ed8" stroke-width="0.8" opacity="0.55">
+          <line x1="200" y1="300" x2="360" y2="310"/>
+          <line x1="200" y1="400" x2="360" y2="390"/>
+        </g>
+        <!-- focused light after lens -->
+        <g stroke="#1d4ed8" stroke-width="0.8" opacity="0.55" fill="none">
+          <path d="M 720,310 Q 820,340 900,350"/>
+          <path d="M 720,350 L 900,350"/>
+          <path d="M 720,390 Q 820,360 900,350"/>
+        </g>
+        <circle cx="900" cy="350" r="5" fill="#1d4ed8" opacity="0.6"/>
+        <text x="910" y="350" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#7984a3" dominant-baseline="middle">retină</text>
+      </svg>
+
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">03</span><span>Cristalin · acomodare și cataractă</span></div>
+      <div class="scale-bar"><span>2 mm</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head">
+        <div class="label">Component cristalin</div>
+        <div class="index" id="indexNum">— / 06</div>
+      </div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related">
+        <div class="related-head">Planșe înrudite</div>
+        <div class="related-list" id="relatedList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Diametru</div><div class="v">9–10 mm</div></div>
+    <div class="meta-cell"><div class="k">Grosime</div><div class="v">≈ 4 mm</div></div>
+    <div class="meta-cell"><div class="k">Putere optică</div><div class="v">+19 D</div></div>
+    <div class="meta-cell"><div class="k">Indice refracție</div><div class="v">1,42</div></div>
+  </div>
+</div>
+
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'cap', name:'Capsulă', latin:'Capsula lentis', x:540, y:140,
+      tags:['membrană elastică'],
+      desc:'Învelișul elastic transparent al cristalinului. <strong>Capsulotomia anterioară</strong> este pasul cheie în chirurgia cataractei — prin ea se extrage nucleul opacifiat.',
+      stats:[['Grosime','5–25 µm'],['Compoziție','Colagen IV']] },
+    { id:'cortex', name:'Cortex', latin:'Cortex lentis', x:540, y:200,
+      tags:['fibre noi'],
+      desc:'Stratul de fibre noi, format continuu de epiteliul ecuatorial pe tot parcursul vieții. Aici apar primele opacifieri în <em>cataracta corticală</em>.',
+      stats:[['Aspect','Spițe radiare'],['Apare','La periferie']] },
+    { id:'nuc', name:'Nucleu', latin:'Nucleus lentis', x:540, y:350,
+      tags:['fibre vechi','dur'],
+      desc:'Centrul cristalinului, format din fibrele cele mai vechi. Se <strong>indurează cu vârsta</strong> — cataracta nucleară dă viziune galben-maronie și pierdere de contrast.',
+      stats:[['Index','Cel mai mare'],['Cataract','Nucleară']] },
+    { id:'zonule', name:'Fibre zonulare', latin:'Zonula ciliaris', x:430, y:255,
+      tags:['suspensorii','acomodare'],
+      desc:'Ligamentele care suspendă cristalinul de corpul ciliar. Prin tensiunea lor permit <strong>acomodarea</strong> — focalizarea aproape/departe.',
+      stats:[['Inserție','Capsulă ecuator'],['Funcție','Acomodare']] },
+    { id:'ciliar', name:'Corp ciliar', latin:'Corpus ciliare', x:280, y:200,
+      tags:['mușchi neted'],
+      desc:'Inelul muscular care prin contracție <strong>relaxează zonula</strong> și permite cristalinului să-și schimbe forma — bombarea pentru focus aproape.',
+      stats:[['Tip mușchi','Neted'],['Inervat','Parasimpatic']] },
+    { id:'suture', name:'Sutură Y', latin:'Suturae lentis', x:540, y:350,
+      tags:['embrionar'],
+      desc:'Liniile de îmbinare a fibrelor lenticulare. Anterior formează un Y normal, posterior un Y inversat — <strong>marker în chirurgia cataractei</strong>.',
+      stats:[['Anterior','Y'],['Posterior','Y inversat']] }
+  ],
+  related: [
+    { label: 'Anatomia ochiului', href: 'eye-sagittal.html' },
+    { label: 'Straturile corneei', href: 'cornea-layers.html' },
+    { label: 'Cataractă · stadii', href: '#' },
+    { label: 'Cristalin artificial (IOL)', href: '#' }
+  ]
+});
+</script>
+</body></html>

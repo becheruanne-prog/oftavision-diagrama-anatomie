@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LASIK — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar"><div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 20 — LASIK</strong></div></div>
+  <div class="hero"><div><div class="eyebrow">Planșa 20 · Tier 2</div><h1>LASIK · <em>4 pași</em></h1></div><div></div>
+    <div><div class="plate-no">FIG. XX</div><div class="lede">Cum se face corecția laser a vederii — pas cu pas.</div></div></div>
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Secțiune cornee · 4 etape</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <g font-family="Manrope" font-size="10" fill="#7984a3" letter-spacing="2" text-anchor="middle">
+          <text x="170" y="125">PAS 1 · FEMTO</text><text x="500" y="125">PAS 2 · FLAP</text>
+          <text x="170" y="430">PAS 3 · EXCIMER</text><text x="500" y="430">PAS 4 · REPOZIȚIE</text>
+        </g>
+        <!-- Step 1 — femtosecond cuts flap edge -->
+        <g transform="translate(40,150)">
+          <path d="M 50,180 Q 50,80 175,40 Q 300,80 300,180 Z" fill="#fbfcff" stroke="#3d4868"/>
+          <path d="M 50,180 Q 50,90 175,60 Q 300,90 300,180" fill="none" stroke="#3a7a92" stroke-width="2"/>
+          <!-- femto laser dots -->
+          <g fill="#7c3aed" stroke="#5b21b6" stroke-width="0.4">
+            <circle cx="100" cy="125" r="2"/><circle cx="135" cy="105" r="2"/><circle cx="175" cy="95" r="2"/>
+            <circle cx="215" cy="105" r="2"/><circle cx="250" cy="125" r="2"/>
+          </g>
+          <!-- laser beams -->
+          <g stroke="#7c3aed" stroke-width="0.6" opacity="0.7"><line x1="100" y1="20" x2="100" y2="125"/><line x1="135" y1="20" x2="135" y2="105"/><line x1="175" y1="20" x2="175" y2="95"/><line x1="215" y1="20" x2="215" y2="105"/><line x1="250" y1="20" x2="250" y2="125"/></g>
+        </g>
+        <!-- Step 2 — flap lifted -->
+        <g transform="translate(370,150)">
+          <path d="M 50,180 Q 50,90 175,60 Q 300,90 300,180" fill="none" stroke="#3d4868" stroke-width="0.8"/>
+          <path d="M 50,180 Q 50,140 90,128 L 300,180 Z" fill="#fbfcff" stroke="#3d4868"/>
+          <!-- flap raised up -->
+          <path d="M 50,180 Q 60,110 110,80 L 300,160" fill="#d8edf4" stroke="#3a7a92" stroke-width="1.5" opacity="0.85"/>
+          <text x="120" y="60" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#3a7a92">flap epitelial-stromal</text>
+          <!-- hinge -->
+          <circle cx="300" cy="170" r="4" fill="#a83838"/>
+          <text x="295" y="195" font-family="Manrope" font-size="9" fill="#7984a3">hinge</text>
+        </g>
+        <!-- Step 3 — excimer ablation -->
+        <g transform="translate(40,450)">
+          <path d="M 50,180 Q 50,140 90,128 L 300,180 Z" fill="#fbfcff" stroke="#3d4868"/>
+          <path d="M 50,180 Q 60,110 110,80 L 300,160" fill="#d8edf4" stroke="#3a7a92" stroke-width="1.2" opacity="0.7"/>
+          <!-- ablation dish (lens-shaped removal) -->
+          <path d="M 100,150 Q 175,170 240,155 Q 230,178 175,185 Q 110,178 100,150 Z" fill="#a83838" opacity="0.55"/>
+          <!-- excimer laser beams (UV) -->
+          <g stroke="#22d3ee" stroke-width="0.6" opacity="0.9">
+            <line x1="120" y1="20" x2="120" y2="155"/><line x1="150" y1="20" x2="150" y2="160"/><line x1="175" y1="20" x2="175" y2="170"/><line x1="200" y1="20" x2="200" y2="160"/><line x1="225" y1="20" x2="225" y2="155"/>
+          </g>
+          <text x="60" y="40" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#0e7490">193 nm UV · sculptează stroma</text>
+        </g>
+        <!-- Step 4 — flap repositioned -->
+        <g transform="translate(370,450)">
+          <path d="M 50,180 Q 50,90 175,55 Q 300,90 300,180" fill="#fbfcff" stroke="#3d4868"/>
+          <!-- subtle ablation contour -->
+          <path d="M 50,180 Q 50,95 175,68 Q 300,95 300,180" fill="none" stroke="#3a7a92" stroke-width="1.5"/>
+          <!-- flap edge line -->
+          <path d="M 50,178 Q 60,135 175,115 Q 290,135 300,178" fill="none" stroke="#3a7a92" stroke-width="0.6" stroke-dasharray="2 2"/>
+          <text x="175" y="40" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#16306b" text-anchor="middle">cornee remodelată · vedere clară</text>
+        </g>
+        <!-- Indicații/contraindicații strip -->
+        <g transform="translate(720,150)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Indicații</text>
+          <text x="0" y="22" font-family="Manrope" font-size="11" fill="#7984a3">Miopie până la −10 D</text>
+          <text x="0" y="42" font-family="Manrope" font-size="11" fill="#7984a3">Hipermetropie până +5 D</text>
+          <text x="0" y="62" font-family="Manrope" font-size="11" fill="#7984a3">Astigmatism până 5 D</text>
+          <text x="0" y="82" font-family="Manrope" font-size="11" fill="#7984a3">Vârstă 21+ · refracție stabilă</text>
+          <text x="0" y="115" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#a83838">Contraindicații</text>
+          <text x="0" y="137" font-family="Manrope" font-size="11" fill="#7984a3">Cornee &lt; 480 µm</text>
+          <text x="0" y="157" font-family="Manrope" font-size="11" fill="#7984a3">Keratoconus suspect</text>
+          <text x="0" y="177" font-family="Manrope" font-size="11" fill="#7984a3">Sarcină · alăptare</text>
+          <text x="0" y="197" font-family="Manrope" font-size="11" fill="#7984a3">Boli autoimune active</text>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">20</span><span>LASIK · pași</span></div>
+      <div class="scale-bar"><span>2 mm</span><span class="bar"></span></div>
+    </div>
+    <aside class="panel"><div class="panel-head"><div class="label">Pas</div><div class="index" id="indexNum">— / 04</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div></aside>
+  </div>
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Durată op.</div><div class="v">~ 10 min / ochi</div></div>
+    <div class="meta-cell"><div class="k">Recuperare</div><div class="v">24–48 h</div></div>
+    <div class="meta-cell"><div class="k">Anestezie</div><div class="v">Picături</div></div>
+    <div class="meta-cell"><div class="k">Predictibilitate</div><div class="v">95% în ±0,5 D</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'femto', name:'Pas 1 · Femtosecond', latin:'Femto-LASIK', x:210, y:280, tags:['IntraLase','15 sec'],
+      desc:'Laser <strong>femtosecond</strong> creează un strat de bule la 100 µm adâncime, conturul flap-ului. Fără lamă.', stats:[['Λ','1053 nm'],['Adâncime','100–110 µm']] },
+    { id:'flap', name:'Pas 2 · Ridicarea flap-ului', latin:'Levatio frangii', x:540, y:280, tags:['hinge','reversibil'],
+      desc:'Flap-ul de 100 µm grosime se ridică cu o spatulă, păstrând <strong>hinge-ul nazal</strong>.', stats:[['Grosime','100 µm'],['Hinge','Nazal']] },
+    { id:'excimer', name:'Pas 3 · Excimer', latin:'Photoablatio', x:210, y:580, tags:['UV','sculpting'],
+      desc:'Laser <strong>UV 193 nm</strong> ablatează stroma după harta refractivă: sferic + cilindric + wavefront.', stats:[['Λ','193 nm UV'],['Per dioptrie','~ 13 µm']] },
+    { id:'reposition', name:'Pas 4 · Repoziție', latin:'Repositio frangii', x:540, y:580, tags:['fără sutură','aderă'],
+      desc:'Flap-ul se așază înapoi. <strong>Aderă natural</strong> prin pompele endoteliale în câteva minute. Fără suturi.', stats:[['Aderență','Naturală'],['Suturi','0']] }
+  ],
+  related: [{label:'Straturile corneei',href:'cornea-layers.html'},{label:'Erori refracție',href:'refractive-errors.html'}]
+});
+</script>
+</body></html>

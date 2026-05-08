@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stadiile cataractei — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 10 — Stadii cataractă</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 10 · Tier 2</div><h1>Stadii <em>cataractă</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. X</div><div class="lede">Patru stadii de opacifiere a cristalinului — și cum vede pacientul în fiecare.</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>4 stadii · vedere pacient</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="lens-clear"><stop offset="0%" stop-color="#fbfcff" stop-opacity="0.95"/><stop offset="100%" stop-color="#7fb6cf"/></radialGradient>
+          <radialGradient id="lens-mod"><stop offset="0%" stop-color="#fdf6e3"/><stop offset="100%" stop-color="#b89858"/></radialGradient>
+          <radialGradient id="lens-adv"><stop offset="0%" stop-color="#f4e0a8"/><stop offset="100%" stop-color="#7a5e2a"/></radialGradient>
+          <radialGradient id="lens-mat"><stop offset="0%" stop-color="#e8d8a0"/><stop offset="100%" stop-color="#3d2810"/></radialGradient>
+        </defs>
+
+        <!-- Stage labels top -->
+        <g font-family="Manrope" font-size="10" fill="#7984a3" letter-spacing="2" text-anchor="middle">
+          <text x="160" y="125">INCIPIENTĂ</text><text x="400" y="125">IMATURĂ</text>
+          <text x="640" y="125">MATURĂ</text><text x="880" y="125">HIPERMATURĂ</text>
+        </g>
+        <g font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b" text-anchor="middle">
+          <text x="160" y="148">Stadiul 1</text><text x="400" y="148">Stadiul 2</text>
+          <text x="640" y="148">Stadiul 3</text><text x="880" y="148">Stadiul 4</text>
+        </g>
+
+        <!-- 4 lens cross-sections -->
+        <g transform="translate(80,180)">
+          <ellipse cx="80" cy="80" rx="55" ry="75" fill="url(#lens-clear)" stroke="#3a7a92"/>
+          <ellipse cx="70" cy="60" rx="6" ry="14" fill="white" opacity="0.7"/>
+        </g>
+        <g transform="translate(320,180)">
+          <ellipse cx="80" cy="80" rx="55" ry="75" fill="url(#lens-mod)" stroke="#7a5e3a"/>
+          <ellipse cx="80" cy="80" rx="32" ry="48" fill="#a87a3a" opacity="0.5"/>
+          <g fill="#7a5e3a" opacity="0.5"><path d="M 80,30 L 75,80 L 80,80 Z"/><path d="M 80,130 L 75,80 L 80,80 Z"/><path d="M 35,80 L 75,75 L 75,85 Z"/><path d="M 125,80 L 85,75 L 85,85 Z"/></g>
+        </g>
+        <g transform="translate(560,180)">
+          <ellipse cx="80" cy="80" rx="55" ry="75" fill="url(#lens-adv)" stroke="#5a4218"/>
+          <ellipse cx="80" cy="80" rx="40" ry="58" fill="#7a5e2a" opacity="0.7"/>
+          <ellipse cx="80" cy="80" rx="20" ry="32" fill="#5a4218" opacity="0.6"/>
+        </g>
+        <g transform="translate(800,180)">
+          <ellipse cx="80" cy="80" rx="55" ry="75" fill="url(#lens-mat)" stroke="#1a0805"/>
+          <ellipse cx="80" cy="80" rx="42" ry="62" fill="#3d2810" opacity="0.85"/>
+          <ellipse cx="80" cy="80" rx="22" ry="35" fill="#1a0805"/>
+          <!-- liquefied cortex hint -->
+          <ellipse cx="80" cy="80" rx="55" ry="75" fill="none" stroke="#1a0805" stroke-width="0.6" stroke-dasharray="2 2"/>
+        </g>
+
+        <!-- Patient's view (what the patient sees) -->
+        <g transform="translate(40,400)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Cum vede pacientul</text>
+          <!-- Stage 1: nearly clear -->
+          <g transform="translate(40,20)">
+            <rect x="0" y="0" width="160" height="120" rx="6" fill="#5a86b8" opacity="0.15" stroke="#7984a3"/>
+            <!-- abstract scene -->
+            <rect x="20" y="80" width="40" height="40" fill="#16306b" opacity="0.7"/>
+            <rect x="70" y="60" width="35" height="60" fill="#3ba3c7" opacity="0.85"/>
+            <rect x="115" y="90" width="30" height="30" fill="#a83838" opacity="0.65"/>
+            <circle cx="135" cy="20" r="10" fill="#fdf6e3"/>
+          </g>
+          <g transform="translate(280,20)">
+            <rect x="0" y="0" width="160" height="120" rx="6" fill="#5a86b8" opacity="0.15" stroke="#7984a3"/>
+            <rect x="20" y="80" width="40" height="40" fill="#16306b" opacity="0.55"/>
+            <rect x="70" y="60" width="35" height="60" fill="#3ba3c7" opacity="0.65"/>
+            <rect x="115" y="90" width="30" height="30" fill="#a83838" opacity="0.5"/>
+            <circle cx="135" cy="20" r="10" fill="#fdf6e3"/>
+            <rect x="0" y="0" width="160" height="120" rx="6" fill="#fdf6e3" opacity="0.4"/>
+          </g>
+          <g transform="translate(520,20)">
+            <rect x="0" y="0" width="160" height="120" rx="6" fill="#5a86b8" opacity="0.15" stroke="#7984a3"/>
+            <rect x="20" y="80" width="40" height="40" fill="#7984a3" opacity="0.4"/>
+            <rect x="70" y="60" width="35" height="60" fill="#7984a3" opacity="0.4"/>
+            <rect x="115" y="90" width="30" height="30" fill="#7984a3" opacity="0.4"/>
+            <circle cx="135" cy="20" r="14" fill="#e8d8a0" opacity="0.85"/>
+            <rect x="0" y="0" width="160" height="120" rx="6" fill="#b89858" opacity="0.6"/>
+            <!-- glare -->
+            <circle cx="135" cy="20" r="30" fill="#fdf6e3" opacity="0.5"/>
+          </g>
+          <g transform="translate(760,20)">
+            <rect x="0" y="0" width="160" height="120" rx="6" fill="#1a0805" stroke="#7984a3"/>
+            <rect x="0" y="0" width="160" height="120" rx="6" fill="#3d2810" opacity="0.85"/>
+            <text x="80" y="68" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#e8d8a0" text-anchor="middle" opacity="0.8">doar lumină / umbre</text>
+          </g>
+        </g>
+
+        <!-- Vision metric bars -->
+        <g transform="translate(40,580)" font-family="Manrope" font-size="10" fill="#7984a3">
+          <text x="0" y="0">Vedere:</text>
+          <text x="120" y="0" fill="#16306b" font-weight="600">10/10</text>
+          <text x="360" y="0" fill="#16306b" font-weight="600">5/10</text>
+          <text x="600" y="0" fill="#16306b" font-weight="600">2/10</text>
+          <text x="840" y="0" fill="#a83838" font-weight="600">PL+</text>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">10</span><span>Stadii cataractă</span></div>
+      <div class="scale-bar"><span>2 mm</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head"><div class="label">Stadiu</div><div class="index" id="indexNum">— / 04</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Indicație chirurgie</div><div class="v">Stadiul 2+</div></div>
+    <div class="meta-cell"><div class="k">Procedură</div><div class="v">Facoemulsificare</div></div>
+    <div class="meta-cell"><div class="k">Durată op.</div><div class="v">~ 15 min</div></div>
+    <div class="meta-cell"><div class="k">Recuperare</div><div class="v">24–48 h</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'s1', name:'Stadiul 1 · Incipientă', latin:'Cataracta incipiens', x:160, y:260, tags:['observare'],
+      desc:'Mici opacifieri periferice, cristalinul încă <strong>aproape transparent</strong>. Vederea bună, fără indicație chirurgicală.', stats:[['Vedere','10/10–8/10'],['Atitudine','Observare']] },
+    { id:'s2', name:'Stadiul 2 · Imatură', latin:'Cataracta immatura', x:400, y:260, tags:['galben','spițe'],
+      desc:'Opacifieri vizibile, cristalinul devine <strong>gălbui</strong>. Apar dificultăți la condusul nocturn și citit. Indicație de operație.', stats:[['Vedere','7/10–4/10'],['Op.','Recomandată']] },
+    { id:'s3', name:'Stadiul 3 · Matură', latin:'Cataracta matura', x:640, y:260, tags:['albă','operează acum'],
+      desc:'Cristalinul complet opac — <strong>pupilă albă</strong>. Vederea redusă la percepția mișcării. Operație urgentă.', stats:[['Vedere','< 2/10'],['Op.','Imediat']] },
+    { id:'s4', name:'Stadiul 4 · Hipermatură', latin:'Cataracta hypermatura', x:880, y:260, tags:['Morgagni','complicații'],
+      desc:'Cortexul s-a lichefiat, nucleul plutește. Risc de <strong>glaucom facolitic, uveită</strong>. Operație în urgență.', stats:[['Vedere','PL+'],['Risc','Glaucom']] }
+  ],
+  related: [
+    { label: 'Cristalin · anatomie', href: 'lens.html' },
+    { label: 'Cristalin artificial (IOL)', href: 'iol.html' }
+  ]
+});
+</script>
+</body></html>

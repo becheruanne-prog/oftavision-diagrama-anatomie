@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DMLA — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 12 — DMLA</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 12 · Tier 2</div><h1>DMLA · <em>maculară</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. XII</div><div class="lede">Degenerescența maculară legată de vârstă — formele uscată și umedă, plus testul Amsler.</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Fundoscopie · 2 forme</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="fundus-d"><stop offset="0%" stop-color="#e8806a"/><stop offset="60%" stop-color="#c45a48"/><stop offset="100%" stop-color="#7a2618"/></radialGradient>
+          <radialGradient id="macula-d"><stop offset="0%" stop-color="#5a1810"/><stop offset="80%" stop-color="#9c3a28"/><stop offset="100%" stop-color="#c45a48" stop-opacity="0"/></radialGradient>
+        </defs>
+
+        <g font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#16306b" text-anchor="middle">
+          <text x="270" y="135">DMLA uscată · atrofică</text>
+          <text x="730" y="135">DMLA umedă · neovasculară</text>
+        </g>
+
+        <!-- DRY form -->
+        <g transform="translate(70,160)">
+          <circle cx="200" cy="200" r="180" fill="url(#fundus-d)" stroke="#3d4868"/>
+          <ellipse cx="220" cy="200" rx="60" ry="48" fill="url(#macula-d)" opacity="0.85"/>
+          <circle cx="220" cy="200" r="20" fill="#3d140e"/>
+          <!-- Drusen (yellow deposits) -->
+          <g fill="#f4d878" stroke="#a87a3a" stroke-width="0.4">
+            <circle cx="200" cy="180" r="4"/><circle cx="240" cy="195" r="5"/>
+            <circle cx="215" cy="220" r="3"/><circle cx="180" cy="210" r="4"/>
+            <circle cx="195" cy="155" r="3"/><circle cx="245" cy="170" r="3"/>
+            <circle cx="260" cy="225" r="4"/><circle cx="180" cy="180" r="3"/>
+          </g>
+          <!-- Geographic atrophy patch -->
+          <ellipse cx="220" cy="200" rx="35" ry="28" fill="#e8d8a8" opacity="0.6"/>
+          <!-- Optic disk -->
+          <ellipse cx="80" cy="200" rx="22" ry="28" fill="#ead8b8" stroke="#7a5e3a"/>
+          <!-- Vessels -->
+          <g fill="none" stroke="#5a1818" stroke-width="2" opacity="0.85">
+            <path d="M 90,185 Q 150,160 220,150"/>
+            <path d="M 90,215 Q 150,240 220,250"/>
+          </g>
+          <text x="200" y="420" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">~ 85% din cazuri · evoluție lentă</text>
+        </g>
+
+        <!-- WET form -->
+        <g transform="translate(530,160)">
+          <circle cx="200" cy="200" r="180" fill="url(#fundus-d)" stroke="#3d4868"/>
+          <ellipse cx="220" cy="200" rx="60" ry="48" fill="url(#macula-d)" opacity="0.85"/>
+          <!-- Subretinal hemorrhage -->
+          <path d="M 195,170 Q 175,180 175,205 Q 185,235 215,235 Q 250,230 255,200 Q 260,170 230,160 Q 210,160 195,170 Z" fill="#3d140e" opacity="0.85"/>
+          <!-- CNV neovessels -->
+          <g fill="none" stroke="#7a2618" stroke-width="0.8" opacity="0.95">
+            <path d="M 220,200 Q 195,185 175,175"/>
+            <path d="M 220,200 Q 200,210 180,215"/>
+            <path d="M 220,200 Q 240,180 250,165"/>
+            <path d="M 220,200 Q 245,215 250,225"/>
+            <path d="M 220,200 Q 215,180 205,165"/>
+            <path d="M 220,200 Q 230,225 235,240"/>
+          </g>
+          <!-- Edema halo -->
+          <ellipse cx="220" cy="200" rx="55" ry="42" fill="none" stroke="#fdf6e3" stroke-width="2" opacity="0.55"/>
+          <ellipse cx="80" cy="200" rx="22" ry="28" fill="#ead8b8" stroke="#7a5e3a"/>
+          <g fill="none" stroke="#5a1818" stroke-width="2" opacity="0.85">
+            <path d="M 90,185 Q 150,160 220,150"/>
+            <path d="M 90,215 Q 150,240 220,250"/>
+          </g>
+          <text x="200" y="420" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">~ 15% din cazuri · evoluție rapidă</text>
+        </g>
+
+        <!-- Amsler grid (bottom) -->
+        <g transform="translate(40,610)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#16306b">Test Amsler · cum vede pacientul:</text>
+          <!-- normal grid -->
+          <g transform="translate(180,-50)" stroke="#16306b" stroke-width="0.5" fill="none">
+            <rect x="0" y="0" width="60" height="60" stroke="#3d4868"/>
+            <line x1="10" y1="0" x2="10" y2="60"/><line x1="20" y1="0" x2="20" y2="60"/><line x1="30" y1="0" x2="30" y2="60"/><line x1="40" y1="0" x2="40" y2="60"/><line x1="50" y1="0" x2="50" y2="60"/>
+            <line x1="0" y1="10" x2="60" y2="10"/><line x1="0" y1="20" x2="60" y2="20"/><line x1="0" y1="30" x2="60" y2="30"/><line x1="0" y1="40" x2="60" y2="40"/><line x1="0" y1="50" x2="60" y2="50"/>
+            <circle cx="30" cy="30" r="1.5" fill="#16306b"/>
+          </g>
+          <text x="210" y="25" font-family="Manrope" font-size="9" fill="#7984a3" text-anchor="middle">normal</text>
+          <!-- distorted grid (metamorphopsia) -->
+          <g transform="translate(380,-50)" stroke="#a83838" stroke-width="0.5" fill="none">
+            <rect x="0" y="0" width="60" height="60" stroke="#3d4868"/>
+            <path d="M 10,0 Q 12,15 8,30 Q 12,45 10,60"/>
+            <path d="M 20,0 Q 24,18 16,30 Q 24,45 20,60"/>
+            <path d="M 30,0 Q 36,20 24,30 Q 36,45 30,60"/>
+            <path d="M 40,0 Q 44,15 36,30 Q 44,45 40,60"/>
+            <path d="M 50,0 Q 52,15 48,30 Q 52,45 50,60"/>
+            <path d="M 0,10 Q 15,12 30,8 Q 45,12 60,10"/>
+            <path d="M 0,20 Q 15,24 30,16 Q 45,24 60,20"/>
+            <path d="M 0,30 Q 15,36 30,24 Q 45,36 60,30"/>
+            <path d="M 0,40 Q 15,44 30,36 Q 45,44 60,40"/>
+            <path d="M 0,50 Q 15,52 30,48 Q 45,52 60,50"/>
+            <ellipse cx="30" cy="30" rx="14" ry="11" fill="#fbfcff" stroke="#3d4868" stroke-width="0.4"/>
+          </g>
+          <text x="410" y="25" font-family="Manrope" font-size="9" fill="#7984a3" text-anchor="middle">DMLA</text>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">12</span><span>DMLA · forme</span></div>
+      <div class="scale-bar"><span>1 DD</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head"><div class="label">Reper</div><div class="index" id="indexNum">— / 05</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Vârstă risc</div><div class="v">50+</div></div>
+    <div class="meta-cell"><div class="k">Forme</div><div class="v">Uscată 85% · Umedă 15%</div></div>
+    <div class="meta-cell"><div class="k">Tratament uscată</div><div class="v">AREDS2 · stil de viață</div></div>
+    <div class="meta-cell"><div class="k">Tratament umedă</div><div class="v">Anti-VEGF intravitros</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'drusen', name:'Drusen', latin:'Druzae', x:280, y:340, tags:['depozite galbene','primul semn'],
+      desc:'<strong>Depozite galben-deschis</strong> sub retină — primul semn al DMLA. Numărul și mărimea lor stratifică riscul.', stats:[['Tipuri','Hard / soft'],['Risc evolutiv','Soft confluentă']] },
+    { id:'atrophy', name:'Atrofie geografică', latin:'Atrophia geographica', x:280, y:360, tags:['hartă','permanent'],
+      desc:'Zone întinse în care <strong>EPR și fotoreceptorii au dispărut</strong> — pete albe pe fundoscopie. Pierdere ireversibilă.', stats:[['Vedere','Scotoame absolute'],['Tratament','Limitat']] },
+    { id:'cnv', name:'Neovascularizație', latin:'Neovascularisatio choroidalis', x:740, y:340, tags:['vase noi','sângerare'],
+      desc:'Vase fragile cresc <strong>din coroidă spre retină</strong>, sângerează și permeabilează lichid. Cauzează pierdere rapidă.', stats:[['VEGF','Crescut'],['Sângerare','Da']] },
+    { id:'edema', name:'Edem macular', latin:'Oedema maculae', x:740, y:380, tags:['lichid','distorsiuni'],
+      desc:'Lichidul din vase noi <strong>distorsionează retina</strong> — liniile drepte par ondulate (metamorfopsie).', stats:[['Test','Amsler'],['Imagistică','OCT']] },
+    { id:'amsler', name:'Test Amsler', latin:'Reticulum Amsler', x:480, y:600, tags:['screening','acasă'],
+      desc:'Grila autotest — pacientul fixează punctul central. Liniile <strong>ondulate sau lipsă</strong> indică DMLA.', stats:[['Frecvență','Săptămânal'],['Distanță','30 cm']] }
+  ],
+  related: [
+    { label: 'Macula și retina', href: 'retina.html' },
+    { label: 'Anatomia ochiului', href: 'eye-sagittal.html' }
+  ]
+});
+</script>
+</body></html>

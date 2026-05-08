@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reflexe pupilare — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar"><div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 28 — Pupila</strong></div></div>
+  <div class="hero"><div><div class="eyebrow">Planșa 28 · Tier 2</div><h1>Pupila · <em>reflexe</em></h1></div><div></div>
+    <div><div class="plate-no">FIG. XXVIII</div><div class="lede">Calea aferentă (CN II) și eferentă (CN III) — reflexul fotomotor și consensual.</div></div></div>
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Schemă neuronală · vedere axială</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="iris-p"><stop offset="0%" stop-color="#3a6a98"/><stop offset="100%" stop-color="#16306b"/></radialGradient>
+        </defs>
+        <!-- Two eyes top -->
+        <g transform="translate(140,140)">
+          <ellipse cx="120" cy="80" rx="100" ry="50" fill="#fbfcff" stroke="#3d4868"/>
+          <circle cx="120" cy="80" r="36" fill="url(#iris-p)"/>
+          <!-- constricted pupil -->
+          <circle cx="120" cy="80" r="6" fill="#0a0a0a"/>
+          <text x="120" y="160" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b" text-anchor="middle">OD · stimulat</text>
+          <!-- Light arrow -->
+          <g stroke="#f4d878" stroke-width="2.5"><line x1="20" y1="40" x2="80" y2="70"/></g>
+          <text x="20" y="32" font-family="Manrope" font-size="10" fill="#a87a3a">lumină</text>
+        </g>
+        <g transform="translate(620,140)">
+          <ellipse cx="120" cy="80" rx="100" ry="50" fill="#fbfcff" stroke="#3d4868"/>
+          <circle cx="120" cy="80" r="36" fill="url(#iris-p)"/>
+          <!-- consensual constriction same -->
+          <circle cx="120" cy="80" r="6" fill="#0a0a0a"/>
+          <text x="120" y="160" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b" text-anchor="middle">OS · consensual</text>
+        </g>
+        <!-- Optic chiasm + brainstem schematic -->
+        <g transform="translate(400,200)">
+          <!-- Optic nerves crossing -->
+          <path d="M -120,40 Q -50,80 0,100 Q 50,80 120,40" fill="none" stroke="#7984a3" stroke-width="3"/>
+          <path d="M -120,40 Q -50,60 0,100 Q 50,60 120,40" fill="none" stroke="#7984a3" stroke-width="3"/>
+          <text x="0" y="115" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#7984a3" text-anchor="middle">chiasma optică</text>
+          <!-- Tracts to LGN/pretectum -->
+          <path d="M 100,80 Q 80,120 60,160" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+          <path d="M -100,80 Q -80,120 -60,160" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+          <!-- Pretectal nuclei -->
+          <ellipse cx="-60" cy="170" rx="12" ry="8" fill="#dbeafe" stroke="#1d4ed8"/>
+          <ellipse cx="60" cy="170" rx="12" ry="8" fill="#dbeafe" stroke="#1d4ed8"/>
+          <text x="0" y="174" font-family="Fraunces,serif" font-style="italic" font-size="10" fill="#1d4ed8" text-anchor="middle">pretectum</text>
+          <!-- bilateral connection -->
+          <line x1="-48" y1="170" x2="48" y2="170" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="2 2"/>
+          <!-- Edinger-Westphal nuclei -->
+          <ellipse cx="-40" cy="220" rx="14" ry="10" fill="#fef3c7" stroke="#a87a3a"/>
+          <ellipse cx="40" cy="220" rx="14" ry="10" fill="#fef3c7" stroke="#a87a3a"/>
+          <text x="0" y="245" font-family="Fraunces,serif" font-style="italic" font-size="10" fill="#a87a3a" text-anchor="middle">Edinger-Westphal · CN III</text>
+          <line x1="-60" y1="178" x2="-40" y2="212" stroke="#1d4ed8" stroke-width="1.4"/>
+          <line x1="60" y1="178" x2="40" y2="212" stroke="#1d4ed8" stroke-width="1.4"/>
+          <line x1="-60" y1="172" x2="40" y2="218" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="2 2"/>
+          <line x1="60" y1="172" x2="-40" y2="218" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="2 2"/>
+          <!-- CN III to ciliary ganglia and back to iris sphincter -->
+          <path d="M -40,228 Q -100,260 -150,255" fill="none" stroke="#a87a3a" stroke-width="2"/>
+          <path d="M 40,228 Q 100,260 150,255" fill="none" stroke="#a87a3a" stroke-width="2"/>
+          <ellipse cx="-150" cy="255" rx="6" ry="6" fill="#a87a3a"/>
+          <ellipse cx="150" cy="255" rx="6" ry="6" fill="#a87a3a"/>
+          <text x="-150" y="280" font-family="Manrope" font-size="9" fill="#a87a3a" text-anchor="middle">gg. ciliar</text>
+          <text x="150" y="280" font-family="Manrope" font-size="9" fill="#a87a3a" text-anchor="middle">gg. ciliar</text>
+          <!-- back to eye sphincter -->
+          <path d="M -150,250 Q -180,180 -240,140" fill="none" stroke="#a87a3a" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <path d="M 150,250 Q 180,180 240,140" fill="none" stroke="#a87a3a" stroke-width="1.5" stroke-dasharray="3 2"/>
+        </g>
+        <!-- Legend -->
+        <g transform="translate(60,520)">
+          <line x1="0" y1="0" x2="40" y2="0" stroke="#1d4ed8" stroke-width="2"/>
+          <text x="50" y="4" font-family="Manrope" font-size="11" fill="#16306b">aferent · CN II (lumina → creier)</text>
+          <line x1="320" y1="0" x2="360" y2="0" stroke="#a87a3a" stroke-width="2"/>
+          <text x="370" y="4" font-family="Manrope" font-size="11" fill="#16306b">eferent · CN III (creier → mușchi sfincter)</text>
+        </g>
+        <g transform="translate(60,560)" font-family="Manrope" font-size="11" fill="#7984a3">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Reflexe</text>
+          <text x="0" y="22">Direct: lumina pe OD → OD se contractă</text>
+          <text x="0" y="42">Consensual: lumina pe OD → OS se contractă</text>
+          <text x="440" y="22">Aproape (near response): mioză + acomodare + convergență</text>
+          <text x="440" y="42">RAPD (Marcus Gunn): leziune CN II — reflex slab pe partea afectată</text>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">28</span><span>Reflexe pupilare</span></div>
+      <div class="scale-bar"><span>schemă</span><span class="bar"></span></div>
+    </div>
+    <aside class="panel"><div class="panel-head"><div class="label">Cale</div><div class="index" id="indexNum">— / 04</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div></aside>
+  </div>
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Pupilă normală</div><div class="v">2–4 mm la lumină</div></div>
+    <div class="meta-cell"><div class="k">Anizocorie</div><div class="v">&gt; 1 mm diferență</div></div>
+    <div class="meta-cell"><div class="k">Mioză</div><div class="v">CN III · parasimpatic</div></div>
+    <div class="meta-cell"><div class="k">Midriază</div><div class="v">Simpatic</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'aff', name:'Cale aferentă', latin:'Via afferens', x:400, y:240, tags:['CN II','lumina'],
+      desc:'Lumina ajunge la <strong>celulele ganglionare melanopsină-pozitive</strong>, prin n. optic și chiasmă, până la pretectum.', stats:[['Nerv','CN II']] },
+    { id:'pretect', name:'Pretectum', latin:'Nucleus pretectalis', x:460, y:370, tags:['decusație bilaterală'],
+      desc:'Nucleu mezencefalic — <strong>trimite eferențe bilaterale</strong> către ambele nuclee Edinger-Westphal. Sursa reflexului consensual.', stats:[['Bilateral','Da']] },
+    { id:'ew', name:'Edinger-Westphal', latin:'Nucleus E-W', x:440, y:420, tags:['parasimp.','CN III'],
+      desc:'Nucleu parasimpatic preganglionar al CN III. <strong>Trimite la ganglionul ciliar</strong>, care inervează sfincterul irisului.', stats:[['Tip','Parasimp.']] },
+    { id:'eff', name:'Cale eferentă', latin:'Via efferens', x:730, y:520, tags:['CN III','sfincter'],
+      desc:'CN III → ganglion ciliar → nervi ciliari scurți → <strong>sfincterul irisului</strong> care contractă pupila.', stats:[['Țintă','M. sfincter pupile']] }
+  ],
+  related: [{label:'Nervul optic',href:'optic-nerve.html'},{label:'Mușchii extraoculari',href:'muscles.html'}]
+});
+</script>
+</body></html>

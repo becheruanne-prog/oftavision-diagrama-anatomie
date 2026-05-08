@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unghi iridocornean — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar"><div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 26 — Unghi iridocornean</strong></div></div>
+  <div class="hero"><div><div class="eyebrow">Planșa 26 · Tier 2</div><h1>Unghi · <em>deschis vs închis</em></h1></div><div></div>
+    <div><div class="plate-no">FIG. XXVI</div><div class="lede">Drenajul umorii apoase și mecanismele celor două tipuri de glaucom.</div></div></div>
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Macro unghi · 50×</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <g font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#16306b" text-anchor="middle">
+          <text x="270" y="125">Unghi deschis · normal</text>
+          <text x="730" y="125">Unghi închis · acut</text>
+        </g>
+        <!-- LEFT: open angle -->
+        <g transform="translate(50,150)">
+          <!-- cornea+sclera segment -->
+          <path d="M 0,200 L 50,200 Q 70,180 100,140 Q 130,80 200,40 L 320,30 L 320,200 Q 220,200 0,200 Z" fill="#d8edf4" stroke="#3a7a92"/>
+          <!-- iris -->
+          <path d="M 320,210 L 200,225 Q 170,235 145,250 L 320,250 Z" fill="#3a6a98" stroke="#16306b"/>
+          <!-- ciliary body -->
+          <path d="M 145,250 Q 130,265 130,290 L 320,290 L 320,250 Z" fill="#7a4838" stroke="#3d140e"/>
+          <!-- Schlemm canal + trabecular meshwork -->
+          <ellipse cx="135" cy="200" rx="6" ry="3" fill="#3ba3c7" stroke="#16306b"/>
+          <text x="120" y="178" font-family="Manrope" font-size="10" fill="#3a7a92" text-anchor="middle">Schlemm</text>
+          <line x1="120" y1="180" x2="132" y2="200" stroke="#7984a3" stroke-width="0.4"/>
+          <!-- trabecular meshwork (hatched) -->
+          <g stroke="#a87a3a" stroke-width="0.6">
+            <line x1="138" y1="200" x2="155" y2="220"/><line x1="142" y1="200" x2="160" y2="225"/><line x1="146" y1="202" x2="165" y2="228"/>
+          </g>
+          <text x="180" y="195" font-family="Manrope" font-size="10" fill="#a87a3a">trabeculum</text>
+          <!-- Aqueous flow arrows -->
+          <g stroke="#3ba3c7" stroke-width="1.4" fill="none" opacity="0.95">
+            <path d="M 280,265 Q 240,250 200,230 Q 170,215 145,210" marker-end="url(#aq1)"/>
+            <path d="M 280,275 Q 230,260 180,245 Q 160,235 145,220" marker-end="url(#aq1)"/>
+          </g>
+          <text x="220" y="295" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#3a7a92">flux umoare apoasă</text>
+          <!-- Angle indicator -->
+          <path d="M 145,225 L 165,205 L 165,228 Z" fill="none" stroke="#16306b" stroke-width="0.6" stroke-dasharray="2 2"/>
+          <text x="172" y="218" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">35°</text>
+        </g>
+        <!-- RIGHT: closed angle -->
+        <g transform="translate(530,150)">
+          <path d="M 0,200 L 50,200 Q 70,180 100,140 Q 130,80 200,40 L 320,30 L 320,200 Q 220,200 0,200 Z" fill="#d8edf4" stroke="#3a7a92"/>
+          <!-- iris bombé pushed forward against cornea -->
+          <path d="M 320,210 L 200,210 Q 170,205 145,200 Q 138,200 138,205 L 320,260 Z" fill="#3a6a98" stroke="#16306b"/>
+          <path d="M 145,200 Q 130,215 130,290 L 320,290 L 320,260 Z" fill="#7a4838" stroke="#3d140e"/>
+          <ellipse cx="135" cy="200" rx="6" ry="3" fill="#a83838" stroke="#7a2618"/>
+          <!-- Block X over angle -->
+          <line x1="130" y1="195" x2="155" y2="218" stroke="#a83838" stroke-width="2.5" opacity="0.9"/>
+          <line x1="155" y1="195" x2="130" y2="218" stroke="#a83838" stroke-width="2.5" opacity="0.9"/>
+          <text x="195" y="180" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#a83838">unghi blocat</text>
+          <!-- Aqueous accumulating -->
+          <g stroke="#3ba3c7" stroke-width="1.2" fill="none" opacity="0.7">
+            <path d="M 280,265 Q 240,235 220,215"/><path d="M 280,275 Q 230,245 200,225"/>
+          </g>
+          <text x="220" y="295" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#a83838">presiune crescută</text>
+          <!-- Pupillary block hint -->
+          <path d="M 320,210 L 280,205" stroke="#a83838" stroke-width="2"/>
+          <text x="295" y="200" font-family="Manrope" font-size="9" fill="#a83838" text-anchor="middle">bloc pupilar</text>
+        </g>
+        <!-- Symptoms strip -->
+        <g transform="translate(60,490)" font-family="Manrope" font-size="11" fill="#7984a3">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Glaucom unghi deschis</text>
+          <text x="0" y="22">· cronic · asimptomatic mult timp</text>
+          <text x="0" y="42">· descoperire la control de rutină</text>
+          <text x="0" y="62">· tratament cu picături + laser SLT</text>
+          <text x="480" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#a83838">Glaucom acut · închidere unghi</text>
+          <text x="480" y="22">· URGENȚĂ &lt; 6 h</text>
+          <text x="480" y="42">· durere · greață · curcubeie · pupilă fixă</text>
+          <text x="480" y="62">· iridotomie laser YAG imediat</text>
+        </g>
+        <defs>
+          <marker id="aq1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0,0 L 10,5 L 0,10 z" fill="#3ba3c7"/></marker>
+        </defs>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">26</span><span>Unghi iridocornean</span></div>
+      <div class="scale-bar"><span>1 mm</span><span class="bar"></span></div>
+    </div>
+    <aside class="panel"><div class="panel-head"><div class="label">Reper</div><div class="index" id="indexNum">— / 04</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div></aside>
+  </div>
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Trabecul</div><div class="v">Drenaj 90%</div></div>
+    <div class="meta-cell"><div class="k">Uvee­scleral</div><div class="v">Drenaj 10%</div></div>
+    <div class="meta-cell"><div class="k">Producție</div><div class="v">2,5 µL/min</div></div>
+    <div class="meta-cell"><div class="k">Volum cameră</div><div class="v">~ 250 µL</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'tm', name:'Trabeculum', latin:'Reticulum trabeculare', x:215, y:380, tags:['filtru','rezistență'],
+      desc:'Sită fibroasă prin care <strong>filtrează 90% din umoare apoasă</strong>. Locul rezistenței principale la flux.', stats:[['Drenaj','90%']] },
+    { id:'schlemm', name:'Canalul Schlemm', latin:'Sinus venosus sclerae', x:185, y:355, tags:['colector'],
+      desc:'Vas circumferențial care <strong>colectează apoasa</strong> filtrată și o trimite în venele episclerale.', stats:[['Diametru','190–350 µm']] },
+    { id:'open', name:'Unghi deschis · 35°', latin:'Angulus apertus', x:265, y:380, tags:['normal'],
+      desc:'Unghi între cornee și iris > 30°. <strong>Drenaj liber</strong>. Glaucomul cronic apare prin disfuncția trabeculului, nu prin închidere.', stats:[['Unghi','&gt; 30°']] },
+    { id:'closed', name:'Unghi închis', latin:'Angulus clausus', x:680, y:380, tags:['urgență','iridotomie'],
+      desc:'Iris împins înainte (bloc pupilar) <strong>blochează trabeculul</strong>. PIO sare la 50–80 mmHg. Iridotomie YAG urgentă.', stats:[['PIO acut','50–80 mmHg'],['Tratament','YAG iridot.']] }
+  ],
+  related: [{label:'Glaucom · câmp vizual',href:'glaucoma-field.html'},{label:'Anatomia ochiului',href:'eye-sagittal.html'}]
+});
+</script>
+</body></html>

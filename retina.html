@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Macula și retina centrală — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 04 — Retina</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 04 · Tier 1</div><h1>Macula și <em>retina centrală</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. IV</div><div class="lede">Vedere fundoscopică a retinei drepte cu macula, foveea, papila optică și arcadele vasculare.</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Fundoscopie · OD</span></div>
+
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="fundus" cx="55%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#e8806a"/>
+            <stop offset="60%" stop-color="#c45a48"/>
+            <stop offset="100%" stop-color="#7a2618"/>
+          </radialGradient>
+          <radialGradient id="macula-grad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#5a1810"/>
+            <stop offset="80%" stop-color="#9c3a28"/>
+            <stop offset="100%" stop-color="#c45a48" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="disk" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fefdf6"/>
+            <stop offset="70%" stop-color="#ead8b8"/>
+            <stop offset="100%" stop-color="#b8966a"/>
+          </radialGradient>
+        </defs>
+
+        <!-- Fundus circle -->
+        <circle cx="500" cy="350" r="280" fill="url(#fundus)" stroke="#3d4868" stroke-width="1.5"/>
+
+        <!-- Macula (darker oval) -->
+        <ellipse cx="540" cy="350" rx="80" ry="60" fill="url(#macula-grad)" opacity="0.85"/>
+        <!-- Foveal pit -->
+        <circle cx="540" cy="350" r="22" fill="#3d140e"/>
+        <circle cx="540" cy="350" r="6" fill="#1a0805"/>
+        <!-- Foveal reflex -->
+        <circle cx="538" cy="348" r="2" fill="#ffd0a8" opacity="0.85"/>
+
+        <!-- Optic disk -->
+        <ellipse cx="280" cy="345" rx="42" ry="48" fill="url(#disk)" stroke="#7a5e3a" stroke-width="1.2"/>
+        <!-- Cup -->
+        <ellipse cx="280" cy="345" rx="14" ry="18" fill="#fbfcff" stroke="#a08658" stroke-width="0.8"/>
+
+        <!-- Vessels — central retinal artery & vein, 4 arcades -->
+        <g fill="none" stroke-linecap="round">
+          <!-- Superior temporal -->
+          <path d="M 290,325 Q 380,280 480,260 Q 580,240 680,210" stroke="#a83838" stroke-width="3"/>
+          <path d="M 295,330 Q 380,290 480,275 Q 590,260 700,235" stroke="#5a1818" stroke-width="3.5"/>
+          <!-- Superior nasal -->
+          <path d="M 270,320 Q 220,290 180,255 Q 150,225 130,195" stroke="#a83838" stroke-width="2.5"/>
+          <path d="M 273,325 Q 225,295 185,265 Q 155,235 135,205" stroke="#5a1818" stroke-width="3"/>
+          <!-- Inferior temporal -->
+          <path d="M 290,365 Q 380,420 480,440 Q 580,460 680,490" stroke="#a83838" stroke-width="3"/>
+          <path d="M 295,370 Q 380,430 480,455 Q 590,475 700,510" stroke="#5a1818" stroke-width="3.5"/>
+          <!-- Inferior nasal -->
+          <path d="M 270,370 Q 220,400 180,435 Q 150,465 130,495" stroke="#a83838" stroke-width="2.5"/>
+          <path d="M 273,365 Q 225,395 185,425 Q 155,455 135,485" stroke="#5a1818" stroke-width="3"/>
+          <!-- Branches -->
+          <path d="M 480,260 Q 540,250 580,260" stroke="#a83838" stroke-width="1.5"/>
+          <path d="M 480,275 Q 540,275 580,290" stroke="#5a1818" stroke-width="1.8"/>
+          <path d="M 480,440 Q 540,450 580,440" stroke="#a83838" stroke-width="1.5"/>
+          <path d="M 480,455 Q 540,470 580,455" stroke="#5a1818" stroke-width="1.8"/>
+          <!-- avoiding macula (avascular zone) -->
+          <path d="M 380,300 Q 460,310 480,290" stroke="#a83838" stroke-width="1.2"/>
+          <path d="M 380,400 Q 460,395 480,410" stroke="#a83838" stroke-width="1.2"/>
+        </g>
+
+        <!-- texture: subtle nerve fiber striations -->
+        <g stroke="#7a2618" stroke-width="0.4" opacity="0.3" fill="none">
+          <path d="M 300,310 Q 400,305 500,310"/>
+          <path d="M 300,330 Q 400,325 500,328"/>
+          <path d="M 300,365 Q 400,370 500,365"/>
+          <path d="M 300,385 Q 400,388 500,385"/>
+        </g>
+
+        <!-- Avascular zone outline (dashed) -->
+        <circle cx="540" cy="350" r="55" fill="none" stroke="#fbfcff" stroke-width="0.6" stroke-dasharray="3 4" opacity="0.4"/>
+
+        <!-- Compass markers (S/I/N/T) -->
+        <g font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#fbfcff" opacity="0.55" text-anchor="middle">
+          <text x="500" y="80">S · superior</text>
+          <text x="500" y="635">I · inferior</text>
+          <text x="200" y="350">N · nazal</text>
+          <text x="800" y="350">T · temporal</text>
+        </g>
+      </svg>
+
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">04</span><span>Macula și retina centrală</span></div>
+      <div class="scale-bar"><span>1 DD</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head">
+        <div class="label">Reper retinian</div>
+        <div class="index" id="indexNum">— / 06</div>
+      </div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related">
+        <div class="related-head">Planșe înrudite</div>
+        <div class="related-list" id="relatedList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Diametru macula</div><div class="v">≈ 5,5 mm</div></div>
+    <div class="meta-cell"><div class="k">Foveea</div><div class="v">1,5 mm</div></div>
+    <div class="meta-cell"><div class="k">Papilă optică</div><div class="v">1,5 × 1,75 mm</div></div>
+    <div class="meta-cell"><div class="k">Distanță macula-disk</div><div class="v">≈ 4,5 mm</div></div>
+  </div>
+</div>
+
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'fovea', name:'Foveea', latin:'Fovea centralis', x:540, y:350,
+      tags:['vedere maximă','doar conuri'],
+      desc:'Centrul retinei, depresiune cu <strong>cea mai mare densitate de conuri</strong>. Aici se proiectează imaginea când privim direct ceva — vederea cea mai fină.',
+      stats:[['Diametru','1,5 mm'],['Conuri','199 000/mm²']] },
+    { id:'macula', name:'Macula', latin:'Macula lutea', x:600, y:310,
+      tags:['pigment galben','vedere centrală'],
+      desc:'Zonă galben-pigmentată cu xantofile, responsabilă de <strong>vederea centrală fină și color</strong>. Afectarea ei = degenerescență maculară (DMLA).',
+      stats:[['Diametru','≈ 5,5 mm'],['Pigment','Luteină']] },
+    { id:'disk', name:'Papilă optică', latin:'Discus nervi optici', x:280, y:345,
+      tags:['punct orb','origine nerv'],
+      desc:'Locul unde axonii ganglionari ies din retină pentru a forma <strong>nervul optic</strong>. Nu conține fotoreceptori — punct orb fiziologic.',
+      stats:[['Cup/Disk','≈ 0,3'],['Diametru','1,5 mm']] },
+    { id:'cup', name:'Excavație papilară', latin:'Excavatio papillae', x:280, y:345,
+      tags:['glaucom','C/D ratio'],
+      desc:'Mica depresiune centrală a papilei. <strong>Adâncirea ei progresivă</strong> (C/D > 0,6) este semn cardinal de glaucom.',
+      stats:[['Normal','C/D < 0,4'],['Suspect','C/D > 0,6']] },
+    { id:'arteries', name:'Arcadele vasculare', latin:'Arteria centralis retinae', x:680, y:215,
+      tags:['4 arcade','de la papilă'],
+      desc:'Artera și vena centrală a retinei se ramifică în 4 arcade — <strong>superior și inferior, temporal și nazal</strong>. Ocluziile lor produc pierderi sectoriale de vedere.',
+      stats:[['Artera','Mai subțire, roșu-deschis'],['Vena','Mai groasă, roșu-închis']] },
+    { id:'fovea-avasc', name:'Zona avasculară', latin:'Zona foveala avascularis', x:495, y:395,
+      tags:['fără vase','transparentă'],
+      desc:'Cercul de 0,5 mm din jurul foveei este <strong>complet lipsit de vase</strong> — esențial pentru claritatea optică maximă a vederii centrale.',
+      stats:[['Diametru','≈ 0,5 mm'],['Vase','Zero']] }
+  ],
+  related: [
+    { label: 'Anatomia ochiului', href: 'eye-sagittal.html' },
+    { label: 'Nervul optic', href: 'optic-nerve.html' },
+    { label: 'DMLA', href: '#' },
+    { label: 'Cristalinul', href: 'lens.html' }
+  ]
+});
+</script>
+</body></html>

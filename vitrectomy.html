@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vitrectomie — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar"><div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 21 — Vitrectomie</strong></div></div>
+  <div class="hero"><div><div class="eyebrow">Planșa 21 · Tier 2</div><h1>Vitrectomie · <em>3 porturi</em></h1></div><div></div>
+    <div><div class="plate-no">FIG. XXI</div><div class="lede">Trei trocare în pars plana — infuzie, lumină, instrument.</div></div></div>
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Secțiune sagitală · 25 G</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="globe-v"><stop offset="0%" stop-color="#fbfcff"/><stop offset="80%" stop-color="#e6ecf7"/><stop offset="100%" stop-color="#a8b8d2"/></radialGradient>
+        </defs>
+        <!-- Globe -->
+        <g transform="translate(280,150)">
+          <circle cx="220" cy="220" r="200" fill="url(#globe-v)" stroke="#3d4868"/>
+          <!-- retina -->
+          <circle cx="220" cy="220" r="195" fill="none" stroke="#c45a48" stroke-width="3" opacity="0.85"/>
+          <!-- cornea bump -->
+          <path d="M 50,200 Q 25,165 70,135 L 90,150 Q 60,170 60,220 Q 60,270 90,290 L 70,305 Q 25,275 50,220 Z" fill="#d8edf4" stroke="#3a7a92" stroke-width="1.2"/>
+          <!-- lens -->
+          <ellipse cx="100" cy="220" rx="20" ry="40" fill="#e8f4fb" stroke="#4a8aa8"/>
+          <!-- vitreous -->
+          <circle cx="240" cy="240" r="160" fill="#dde9f4" opacity="0.5"/>
+          <!-- pars plana labels -->
+          <line x1="120" y1="148" x2="170" y2="170" stroke="#a83838" stroke-width="0.6" stroke-dasharray="2 2"/>
+          <text x="100" y="140" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#a83838">pars plana 3,5–4 mm</text>
+          <!-- 3 trocars -->
+          <!-- Port 1: Infusion (lower temporal) -->
+          <g transform="translate(360,360) rotate(-30)">
+            <rect x="0" y="-3" width="120" height="6" fill="#3d4868"/>
+            <rect x="-8" y="-7" width="14" height="14" fill="#5a86b8" stroke="#16306b"/>
+            <text x="125" y="3" font-family="Manrope" font-size="10" fill="#16306b">infuzie BSS</text>
+          </g>
+          <!-- Port 2: Light pipe (upper temporal) -->
+          <g transform="translate(360,80) rotate(30)">
+            <rect x="0" y="-3" width="120" height="6" fill="#3d4868"/>
+            <rect x="-8" y="-7" width="14" height="14" fill="#f4d878" stroke="#a87a3a"/>
+            <text x="125" y="3" font-family="Manrope" font-size="10" fill="#16306b">light pipe</text>
+            <!-- light cone -->
+            <path d="M 0,-3 L -150,-50 L -150,50 L 0,3 Z" fill="#fdf6e3" opacity="0.4"/>
+          </g>
+          <!-- Port 3: Vitrector (upper nasal) -->
+          <g transform="translate(80,80) rotate(-30) scale(-1,1)">
+            <rect x="0" y="-3" width="120" height="6" fill="#3d4868"/>
+            <rect x="-8" y="-7" width="14" height="14" fill="#a83838" stroke="#7a2618"/>
+            <text x="-115" y="3" font-family="Manrope" font-size="10" fill="#16306b">vitrector</text>
+          </g>
+          <!-- Vitrector tip cutting in vitreous -->
+          <g transform="translate(170,150)">
+            <line x1="0" y1="0" x2="50" y2="50" stroke="#3d4868" stroke-width="3"/>
+            <circle cx="55" cy="55" r="4" fill="#a83838"/>
+            <!-- Cut vitreous fibers -->
+            <g stroke="#3ba3c7" stroke-width="0.5" opacity="0.6"><path d="M 60,55 Q 80,55 90,75"/><path d="M 60,60 Q 80,70 95,90"/></g>
+          </g>
+        </g>
+        <!-- Step strip -->
+        <g transform="translate(40,560)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Indicații vitrectomie</text>
+          <g font-family="Manrope" font-size="11" fill="#7984a3">
+            <text x="0" y="25">· hemoragie vitreeană</text>
+            <text x="220" y="25">· dezlipire de retină</text>
+            <text x="440" y="25">· membrană epiretiniană</text>
+            <text x="680" y="25">· corp străin intraocular</text>
+            <text x="0" y="50">· gaură maculară</text>
+            <text x="220" y="50">· endoftalmită</text>
+            <text x="440" y="50">· retinopatie diabetică</text>
+            <text x="680" y="50">· ablatio post-trauma</text>
+          </g>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">21</span><span>Vitrectomie 25 G</span></div>
+      <div class="scale-bar"><span>5 mm</span><span class="bar"></span></div>
+    </div>
+    <aside class="panel"><div class="panel-head"><div class="label">Port</div><div class="index" id="indexNum">— / 04</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div></aside>
+  </div>
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Calibru</div><div class="v">23 / 25 / 27 G</div></div>
+    <div class="meta-cell"><div class="k">Anestezie</div><div class="v">Peribulbară</div></div>
+    <div class="meta-cell"><div class="k">Tampondaj</div><div class="v">Aer · gaz · ulei</div></div>
+    <div class="meta-cell"><div class="k">Spitalizare</div><div class="v">Day-case</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'pars', name:'Pars plana', latin:'Pars plana corporis ciliaris', x:380, y:300, tags:['intrare sigură','3,5 mm'],
+      desc:'Zona sigură de intrare — la <strong>3,5–4 mm de limbus</strong>, fără retină funcțională. Toate trocarele intră aici.', stats:[['Distanță','3,5 mm'],['Risc retină','Minim']] },
+    { id:'inf', name:'Infuzie BSS', latin:'Portus infusionis', x:580, y:520, tags:['port 1','presiune'],
+      desc:'Soluție salină echilibrată menține <strong>presiunea intraoculară</strong> constantă pe durata operației.', stats:[['Soluție','BSS Plus'],['Flux','Auto-reglat']] },
+    { id:'light', name:'Light pipe', latin:'Endoluminator', x:680, y:240, tags:['port 2','LED xenon'],
+      desc:'Iluminator endoocular — <strong>xenon sau LED</strong> printr-o fibră optică flexibilă. Filtre pentru retină.', stats:[['Sursă','Xenon / LED'],['Filtru','Galben']] },
+    { id:'vit', name:'Vitrector', latin:'Vitrectomus', x:430, y:330, tags:['port 3','5000 cuts/min'],
+      desc:'Mâner cu <strong>cuter rotativ și aspirație</strong> — taie și aspiră vitrosul fragmentat fără tracțiune retiniană.', stats:[['Cadență','7500 cpm'],['Aspirație','650 mmHg']] }
+  ],
+  related: [{label:'Anatomia ochiului',href:'eye-sagittal.html'},{label:'Dezlipire de retină',href:'retinal-detachment.html'}]
+});
+</script>
+</body></html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROP — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar"><div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 27 — ROP</strong></div></div>
+  <div class="hero"><div><div class="eyebrow">Planșa 27 · Tier 2</div><h1>Retinopatia <em>prematurului</em></h1></div><div></div>
+    <div><div class="plate-no">FIG. XXVII</div><div class="lede">Zonele I-III, stadiile 1-5 și plus disease.</div></div></div>
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Fundoscopie · zone</span></div>
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="rop-fund"><stop offset="0%" stop-color="#e8806a"/><stop offset="60%" stop-color="#c45a48"/><stop offset="100%" stop-color="#7a2618"/></radialGradient>
+        </defs>
+        <!-- Big fundus showing zones -->
+        <g transform="translate(80,140)">
+          <circle cx="220" cy="220" r="200" fill="url(#rop-fund)" stroke="#3d4868"/>
+          <!-- Zone I dashed circle around macula+disk -->
+          <circle cx="220" cy="220" r="60" fill="none" stroke="#fdf6e3" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <text x="220" y="222" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#fdf6e3" text-anchor="middle">Zona I</text>
+          <!-- Zone II ring -->
+          <circle cx="220" cy="220" r="130" fill="none" stroke="#fdf6e3" stroke-width="1" stroke-dasharray="4 3" opacity="0.85"/>
+          <text x="220" y="118" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#fdf6e3" text-anchor="middle">Zona II</text>
+          <!-- Zone III crescent (temporal) -->
+          <text x="350" y="222" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#fdf6e3" text-anchor="middle">III</text>
+          <!-- Optic disk (nasal) -->
+          <ellipse cx="155" cy="220" rx="20" ry="24" fill="#ead8b8" stroke="#7a5e3a"/>
+          <!-- Macula -->
+          <ellipse cx="245" cy="220" rx="18" ry="14" fill="#5a1810"/>
+          <!-- Vessels emerging from disk and stopping at ridge -->
+          <g stroke="#5a1818" stroke-width="2" fill="none">
+            <path d="M 165,205 Q 200,180 230,165 Q 260,150 285,140"/>
+            <path d="M 165,235 Q 200,260 230,275 Q 260,290 285,300"/>
+            <path d="M 175,215 Q 210,200 245,195 Q 275,190 290,185"/>
+            <path d="M 175,225 Q 210,240 245,245 Q 275,250 290,255"/>
+            <!-- abnormal tortuous (plus disease) -->
+            <path d="M 165,200 Q 175,180 170,155 Q 180,140 195,125" stroke-width="3"/>
+            <path d="M 165,240 Q 175,260 170,285 Q 180,300 195,315" stroke-width="3"/>
+          </g>
+          <!-- Demarcation ridge (stage 2) -->
+          <path d="M 290,140 Q 320,180 330,220 Q 320,260 290,300" fill="none" stroke="#fdf6e3" stroke-width="4"/>
+          <!-- Neovascular tufts (stage 3) -->
+          <g fill="#a83838" stroke="#7a2618" stroke-width="0.4">
+            <circle cx="290" cy="160" r="4"/><circle cx="305" cy="180" r="5"/><circle cx="320" cy="220" r="4"/><circle cx="305" cy="260" r="5"/><circle cx="290" cy="285" r="4"/>
+          </g>
+          <!-- avascular periphery -->
+          <text x="380" y="220" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#fdf6e3" text-anchor="middle" opacity="0.7">avasc.</text>
+        </g>
+        <!-- stages strip on right -->
+        <g transform="translate(620,160)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Stadii</text>
+          <g font-family="Manrope" font-size="11" fill="#7984a3">
+            <text x="0" y="25" fill="#16306b">1 · linie demarcație</text>
+            <text x="0" y="50" fill="#16306b">2 · creastă (ridge)</text>
+            <text x="0" y="75" fill="#16306b">3 · neovascularizație extra-retiniană</text>
+            <text x="0" y="100" fill="#a83838">4 · dezlipire parțială</text>
+            <text x="0" y="125" fill="#a83838">5 · dezlipire totală · pâlnie</text>
+            <text x="0" y="160" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Plus disease</text>
+            <text x="0" y="180">vase tortuoase + dilatate</text>
+            <text x="0" y="195">indicație de tratament</text>
+            <text x="0" y="230" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Tratament</text>
+            <text x="0" y="250">laser fotocoagulare</text>
+            <text x="0" y="265">anti-VEGF intravitros</text>
+            <text x="0" y="280">vitrectomie (st. 4-5)</text>
+          </g>
+        </g>
+        <!-- Bottom: screening criteria -->
+        <g transform="translate(60,560)">
+          <text x="0" y="0" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b">Criterii screening</text>
+          <text x="0" y="25" font-family="Manrope" font-size="11" fill="#7984a3">Vârstă gestațională ≤ 30 săpt</text>
+          <text x="280" y="25" font-family="Manrope" font-size="11" fill="#7984a3">Greutate la naștere ≤ 1500 g</text>
+          <text x="560" y="25" font-family="Manrope" font-size="11" fill="#7984a3">Oxigenoterapie suplimentară</text>
+          <text x="0" y="50" font-family="Manrope" font-size="11" fill="#7984a3">Primul examen: 4–6 săpt postnatal</text>
+          <text x="280" y="50" font-family="Manrope" font-size="11" fill="#7984a3">Repetare la 1–2 săptămâni</text>
+        </g>
+      </svg>
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">27</span><span>ROP · zone și stadii</span></div>
+      <div class="scale-bar"><span>1 DD</span><span class="bar"></span></div>
+    </div>
+    <aside class="panel"><div class="panel-head"><div class="label">Reper</div><div class="index" id="indexNum">— / 04</div></div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related"><div class="related-head">Planșe înrudite</div><div class="related-list" id="relatedList"></div></div></aside>
+  </div>
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Risc</div><div class="v">Prematur &lt; 1500 g</div></div>
+    <div class="meta-cell"><div class="k">Cauză</div><div class="v">Vascularizație incompletă + O₂</div></div>
+    <div class="meta-cell"><div class="k">Tratament</div><div class="v">Laser · anti-VEGF</div></div>
+    <div class="meta-cell"><div class="k">Screening</div><div class="v">4–6 săpt postnatal</div></div>
+  </div>
+</div>
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'z1', name:'Zona I', latin:'Zona centralis', x:300, y:360, tags:['cea mai severă'],
+      desc:'Cerc cu raza = 2× distanța papilă-fovee. <strong>Boala aici = forma cea mai gravă</strong>.', stats:[['Rază','2× DF']] },
+    { id:'z2', name:'Zona II', latin:'Zona intermedia', x:300, y:240, tags:['frecventă'],
+      desc:'Inel din Zona I până la <strong>ora serrata nazală</strong>. Locul cel mai frecvent al bolii.', stats:[['Limită','Ora serrata nazal']] },
+    { id:'ridge', name:'Creastă (ridge)', latin:'Crista demarcationis', x:430, y:330, tags:['stadiul 2'],
+      desc:'Linia de demarcație devine <strong>palpabilă în 3D</strong>. Stadiul 2 — încă reversibil cu monitorizare.', stats:[['Stadiu','2']] },
+    { id:'plus', name:'Plus disease', latin:'Vasa tortuosa et dilatata', x:200, y:180, tags:['indicație tratament'],
+      desc:'<strong>Vase tortuoase și dilatate</strong> la polul posterior — semn de severitate. Indicație imediată de tratament.', stats:[['Tratament','Laser / anti-VEGF']] }
+  ],
+  related: [{label:'Macula și retina',href:'retina.html'},{label:'Dezlipire de retină',href:'retinal-detachment.html'}]
+});
+</script>
+</body></html>

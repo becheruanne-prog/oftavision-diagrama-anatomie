@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mușchii extraoculari — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 06 — Mușchi</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 06 · Tier 1</div><h1>Mușchii <em>extraoculari</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. VI</div><div class="lede">Cei 6 mușchi care mișcă globul ocular — 4 drepți și 2 oblici, vedere antero-laterală.</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Vedere oblică · OD</span></div>
+
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="globe-m" cx="40%" cy="40%" r="55%">
+            <stop offset="0%" stop-color="#fbfcff"/>
+            <stop offset="80%" stop-color="#e6ecf7"/>
+            <stop offset="100%" stop-color="#a8b8d2"/>
+          </radialGradient>
+          <linearGradient id="muscle-g" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#d97464"/>
+            <stop offset="100%" stop-color="#a04030"/>
+          </linearGradient>
+          <linearGradient id="tendon-g" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#f0e8d8"/>
+            <stop offset="100%" stop-color="#c8b890"/>
+          </linearGradient>
+          <pattern id="muscle-stripes" x="0" y="0" width="6" height="3" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="1.5" x2="6" y2="1.5" stroke="#7a2818" stroke-width="0.3" opacity="0.55"/>
+          </pattern>
+        </defs>
+
+        <!-- Annulus of Zinn (origin ring at apex) -->
+        <ellipse cx="850" cy="350" rx="14" ry="50" fill="#9c7858" stroke="#3d4868" stroke-width="0.8"/>
+        <text x="870" y="430" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#7984a3">anulus Zinn</text>
+
+        <!-- Superior oblique muscle (wraps around trochlea pulley) -->
+        <path d="M 850,310 Q 700,260 540,210 L 480,200 Q 470,200 470,210 L 480,220 Q 460,235 470,250" fill="url(#muscle-g)" stroke="#5a1818" stroke-width="0.8"/>
+        <path d="M 850,310 Q 700,260 540,210 L 480,200 Q 470,200 470,210 L 480,220 Q 460,235 470,250" fill="url(#muscle-stripes)" stroke="none"/>
+        <!-- Trochlea (pulley) -->
+        <circle cx="475" cy="215" r="10" fill="#b8966a" stroke="#3d4868" stroke-width="0.7"/>
+        <!-- SO tendon to globe -->
+        <path d="M 470,225 Q 460,250 420,265 Q 380,275 350,290" fill="none" stroke="#e8d8b0" stroke-width="6"/>
+        <path d="M 470,225 Q 460,250 420,265 Q 380,275 350,290" fill="none" stroke="#a8966a" stroke-width="0.8"/>
+
+        <!-- Superior rectus -->
+        <path d="M 850,330 Q 650,260 480,200 L 380,180 Q 350,180 360,210 L 420,235 Q 360,260 360,290" fill="url(#muscle-g)" stroke="#5a1818" stroke-width="0.8"/>
+        <path d="M 850,330 Q 650,260 480,200 L 380,180 Q 350,180 360,210 L 420,235 Q 360,260 360,290" fill="url(#muscle-stripes)" stroke="none"/>
+
+        <!-- Lateral rectus (going to right of viewer) -->
+        <path d="M 850,350 L 700,350 L 600,350 L 500,355 L 450,360 L 420,370" fill="none"/>
+        <path d="M 850,360 Q 700,365 540,365 L 460,365 Q 430,365 425,375 L 460,378 Q 430,378 410,375" fill="url(#muscle-g)" stroke="#5a1818" stroke-width="0.8"/>
+        <path d="M 850,340 Q 700,345 540,345 L 460,345 Q 430,345 425,335 L 460,338 Q 430,338 410,340 L 460,365 L 540,365 Q 700,365 850,360 Z" fill="url(#muscle-g)" stroke="#5a1818" stroke-width="0.8"/>
+        <path d="M 850,340 Q 700,345 540,345 L 460,345 Q 430,345 425,335 L 460,338 Q 430,338 410,340 L 460,365 L 540,365 Q 700,365 850,360 Z" fill="url(#muscle-stripes)" stroke="none"/>
+
+        <!-- Inferior rectus -->
+        <path d="M 850,370 Q 650,440 480,500 L 380,520 Q 350,520 360,490 L 420,465 Q 360,440 360,410" fill="url(#muscle-g)" stroke="#5a1818" stroke-width="0.8"/>
+        <path d="M 850,370 Q 650,440 480,500 L 380,520 Q 350,520 360,490 L 420,465 Q 360,440 360,410" fill="url(#muscle-stripes)" stroke="none"/>
+
+        <!-- Inferior oblique (originates from anterior medial floor of orbit) -->
+        <path d="M 250,520 Q 320,480 380,440 L 420,420 Q 440,420 435,440 L 410,455" fill="url(#muscle-g)" stroke="#5a1818" stroke-width="0.8"/>
+        <path d="M 250,520 Q 320,480 380,440 L 420,420 Q 440,420 435,440 L 410,455" fill="url(#muscle-stripes)" stroke="none"/>
+
+        <!-- Globe (drawn after some muscles to show layering) -->
+        <circle cx="270" cy="350" r="160" fill="url(#globe-m)" stroke="#3d4868" stroke-width="1.5"/>
+        <!-- Cornea bulge -->
+        <ellipse cx="135" cy="350" rx="30" ry="50" fill="#d8edf4" opacity="0.6" stroke="#3a7a92" stroke-width="0.8"/>
+
+        <!-- Re-draw insertion points (in front of globe so they look attached) -->
+        <!-- SR tendon insertion -->
+        <ellipse cx="320" cy="245" rx="40" ry="6" fill="#e8d8b0" stroke="#a8966a" stroke-width="0.6" transform="rotate(-25 320 245)"/>
+        <!-- IR tendon insertion -->
+        <ellipse cx="320" cy="455" rx="40" ry="6" fill="#e8d8b0" stroke="#a8966a" stroke-width="0.6" transform="rotate(25 320 455)"/>
+        <!-- LR tendon -->
+        <ellipse cx="305" cy="350" rx="35" ry="6" fill="#e8d8b0" stroke="#a8966a" stroke-width="0.6"/>
+        <!-- IO tendon (back of globe) -->
+        <ellipse cx="370" cy="430" rx="30" ry="5" fill="#e8d8b0" stroke="#a8966a" stroke-width="0.6" transform="rotate(15 370 430)"/>
+        <!-- SO tendon (back top) -->
+        <ellipse cx="370" cy="290" rx="30" ry="5" fill="#e8d8b0" stroke="#a8966a" stroke-width="0.6" transform="rotate(-15 370 290)"/>
+
+        <!-- Direction compass -->
+        <g transform="translate(150,580)" font-family="Fraunces,serif" font-style="italic" font-size="11" fill="#7984a3">
+          <text x="0" y="0">↑ superior  · ↓ inferior  · → temporal · ← nazal</text>
+        </g>
+      </svg>
+
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">06</span><span>Cei 6 mușchi extraoculari</span></div>
+      <div class="scale-bar"><span>10 mm</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head">
+        <div class="label">Mușchi</div>
+        <div class="index" id="indexNum">— / 06</div>
+      </div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related">
+        <div class="related-head">Planșe înrudite</div>
+        <div class="related-list" id="relatedList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Mușchi totali</div><div class="v">6 perechi</div></div>
+    <div class="meta-cell"><div class="k">Origine comună</div><div class="v">Anulus Zinn</div></div>
+    <div class="meta-cell"><div class="k">Inervație</div><div class="v">CN III, IV, VI</div></div>
+    <div class="meta-cell"><div class="k">Mișcări</div><div class="v">9 direcții</div></div>
+  </div>
+</div>
+
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'sr', name:'Drept superior', latin:'M. rectus superior', x:600, y:235,
+      tags:['CN III','elevație'],
+      desc:'Ridică globul ocular și contribuie la <strong>aducție și inrotație</strong>. Inervat de oculomotor (CN III). Insertia: 7,7 mm de limb.',
+      stats:[['Inervație','CN III'],['Acțiune','Elevație']] },
+    { id:'ir', name:'Drept inferior', latin:'M. rectus inferior', x:600, y:475,
+      tags:['CN III','depresie'],
+      desc:'Coboară globul și produce <strong>aducție și exrotație</strong>. Cel mai frecvent prins în fracturi de planșeu orbital (blowout).',
+      stats:[['Inervație','CN III'],['Acțiune','Depresie']] },
+    { id:'lr', name:'Drept lateral', latin:'M. rectus lateralis', x:660, y:355,
+      tags:['CN VI','abducție'],
+      desc:'Singurul mușchi care duce ochiul <strong>spre temporal</strong>. Inervat de abducens (CN VI). Paralizia sa = esotropie + diplopie orizontală.',
+      stats:[['Inervație','CN VI'],['Acțiune','Abducție']] },
+    { id:'so', name:'Oblic superior', latin:'M. obliquus superior', x:475, y:215,
+      tags:['CN IV','intortie'],
+      desc:'Singurul cu trohlee — un scripete cartilaginos prin care trece tendonul. Produce <strong>intortie, depresie și abducție</strong>. Inervat de trohlear (CN IV).',
+      stats:[['Inervație','CN IV'],['Trohlee','Da']] },
+    { id:'io', name:'Oblic inferior', latin:'M. obliquus inferior', x:300, y:480,
+      tags:['CN III','extorsie'],
+      desc:'Singurul mușchi care <strong>nu pornește din anulus Zinn</strong> — origine pe planșeul orbital. Produce extorsie, elevație și abducție.',
+      stats:[['Inervație','CN III'],['Origine','Planșeu orbital']] },
+    { id:'mr', name:'Drept medial', latin:'M. rectus medialis', x:340, y:355,
+      tags:['CN III','aducție'],
+      desc:'Cel mai puternic mușchi extraocular. Duce ochiul <strong>spre nas</strong>. Cel mai frecvent operat în chirurgia strabismului.',
+      stats:[['Inervație','CN III'],['Acțiune','Aducție']] }
+  ],
+  related: [
+    { label: 'Anatomia ochiului', href: 'eye-sagittal.html' },
+    { label: 'Strabism', href: '#' },
+    { label: 'Nervul optic', href: 'optic-nerve.html' }
+  ]
+});
+</script>
+</body></html>

@@ -1,0 +1,1317 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Anatomia ochiului — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Oftavision brand */
+    --navy-900: #0f1f4a;
+    --navy-800: #16306b;
+    --navy-700: #1d4ed8;
+    --navy-600: #2563cf;
+    --navy-500: #3b6fd6;
+    --teal: #3ba3c7;
+    --teal-soft: #8ec7d9;
+
+    /* Cool blue/lavender neutrals (was warm parchment) */
+    --bone: #fbfcff;
+    --bone-2: #eef1f8;
+    --paper: #f4f6fc;
+    --ink: #0f1f4a;
+    --ink-soft: #3d4868;
+    --ink-mute: #7984a3;
+    --rule: #d4dbe9;
+
+    --bg: #f0f0f8;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Manrope', system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- Frame / chrome ---------- */
+  .page {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 32px 40px 64px;
+  }
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .brand-mark {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--navy-800);
+    letter-spacing: -0.01em;
+  }
+  .brand-mark .dot { color: var(--teal); }
+  .brand-sub {
+    font-size: 11px;
+    color: var(--ink-mute);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .crumbs {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+    color: var(--ink-mute);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .crumbs span.sep { opacity: 0.4; }
+  .crumbs strong { color: var(--navy-800); font-weight: 600; }
+
+  /* ---------- Hero header ---------- */
+  .hero {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: end;
+    gap: 32px;
+    padding: 0 0 24px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 28px;
+  }
+  .hero .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 56px;
+    line-height: 1.0;
+    color: var(--navy-900);
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--navy-700);
+    font-weight: 400;
+  }
+  .hero .lede {
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    max-width: 360px;
+    text-align: right;
+  }
+  .hero .plate-no {
+    font-family: 'Fraunces', serif;
+    font-size: 13px;
+    color: var(--ink-mute);
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+    text-align: right;
+  }
+
+  /* ---------- Stage ---------- */
+  .stage {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 24px;
+    align-items: stretch;
+  }
+  .canvas-card {
+    position: relative;
+    background:
+      radial-gradient(ellipse at 30% 20%, #fbfcff 0%, #eef1f8 60%, #d4dbe9 100%);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+    min-height: 640px;
+    box-shadow: 0 1px 0 rgba(15,31,74,0.04), 0 24px 48px -32px rgba(15,31,74,0.18);
+  }
+  .canvas-card.dark {
+    background: radial-gradient(ellipse at 30% 20%, #1a2548 0%, #0e1730 70%, #070c1f 100%);
+  }
+
+  /* paper grain */
+  .canvas-card::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(29,78,216,0.05) 0, transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(59,163,199,0.04) 0, transparent 40%);
+    pointer-events: none;
+  }
+  .canvas-card.dark::before { opacity: 0.25; }
+
+  /* corner registration marks */
+  .reg {
+    position: absolute;
+    width: 18px; height: 18px;
+    border-color: var(--ink-mute);
+    border-style: solid;
+    opacity: 0.35;
+    pointer-events: none;
+  }
+  .reg.tl { top: 14px; left: 14px; border-width: 1px 0 0 1px; }
+  .reg.tr { top: 14px; right: 14px; border-width: 1px 1px 0 0; }
+  .reg.bl { bottom: 14px; left: 14px; border-width: 0 0 1px 1px; }
+  .reg.br { bottom: 14px; right: 14px; border-width: 0 1px 1px 0; }
+  .canvas-card.dark .reg { border-color: rgba(255,255,255,0.4); }
+
+  /* caption strip */
+  .strip {
+    position: absolute;
+    left: 28px; bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .strip .num {
+    font-family: 'Fraunces', serif;
+    font-size: 14px;
+    color: var(--navy-800);
+    letter-spacing: 0;
+    font-weight: 600;
+  }
+  .canvas-card.dark .strip { color: rgba(255,255,255,0.6); }
+  .canvas-card.dark .strip .num { color: var(--teal-soft); }
+
+  .scale-bar {
+    position: absolute;
+    right: 28px; bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    color: var(--ink-mute);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .scale-bar .bar {
+    width: 60px; height: 1px;
+    background: var(--ink-mute);
+    position: relative;
+  }
+  .scale-bar .bar::before, .scale-bar .bar::after {
+    content: ""; position: absolute; top: -3px; width: 1px; height: 7px;
+    background: var(--ink-mute);
+  }
+  .scale-bar .bar::before { left: 0; }
+  .scale-bar .bar::after { right: 0; }
+  .canvas-card.dark .scale-bar { color: rgba(255,255,255,0.55); }
+  .canvas-card.dark .scale-bar .bar,
+  .canvas-card.dark .scale-bar .bar::before,
+  .canvas-card.dark .scale-bar .bar::after { background: rgba(255,255,255,0.55); }
+
+  /* SVG container */
+  .eye-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    display: block;
+  }
+
+  /* ---------- Side panel ---------- */
+  .panel {
+    background: var(--bone);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 28px 28px 24px;
+    display: flex;
+    flex-direction: column;
+    min-height: 640px;
+    position: relative;
+  }
+  .panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 18px;
+  }
+  .panel-head .label {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .panel-head .index {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--navy-800);
+    font-weight: 500;
+  }
+
+  .part-name {
+    font-family: 'Fraunces', serif;
+    font-size: 36px;
+    line-height: 1.05;
+    color: var(--navy-900);
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+  }
+  .part-latin {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--ink-mute);
+    margin: 0 0 18px;
+  }
+
+  .part-tags {
+    display: flex; gap: 6px; flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .tag {
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: var(--bone-2);
+    color: var(--ink-soft);
+    border: 1px solid var(--rule);
+    font-weight: 500;
+  }
+  .tag.accent {
+    background: rgba(59,163,199,0.12);
+    color: var(--navy-800);
+    border-color: rgba(59,163,199,0.35);
+  }
+
+  .part-desc {
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    margin: 0 0 16px;
+    text-wrap: pretty;
+  }
+  .part-desc strong { color: var(--ink); font-weight: 600; }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 1px dashed var(--rule);
+    border-bottom: 1px dashed var(--rule);
+    margin-bottom: 16px;
+  }
+  .stat .stat-label {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 4px;
+  }
+  .stat .stat-value {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--navy-800);
+    font-weight: 500;
+  }
+
+  .related {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+  }
+  .related-head {
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 10px;
+  }
+  .related-list {
+    display: flex; flex-direction: column;
+    gap: 2px;
+  }
+  .related-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 4px;
+    border-bottom: 1px solid transparent;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    cursor: pointer;
+    transition: color .15s;
+  }
+  .related-item:hover { color: var(--navy-700); }
+  .related-item .arrow { color: var(--ink-mute); font-size: 12px; }
+  .related-item:hover .arrow { color: var(--navy-700); }
+
+  /* ---------- Hotspots ---------- */
+  .hs-layer {
+    position: absolute; inset: 0;
+    pointer-events: none;
+  }
+  .hs {
+    position: absolute;
+    pointer-events: auto;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    width: 28px; height: 28px;
+    display: grid; place-items: center;
+  }
+  .hs .ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1.5px solid var(--navy-700);
+    background: rgba(255,255,255,0.85);
+    transition: all .2s ease;
+  }
+  .hs .num {
+    position: relative;
+    font-family: 'Fraunces', serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy-800);
+    z-index: 2;
+  }
+  .hs::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    border: 1px solid var(--navy-700);
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all .35s ease;
+  }
+  .hs:hover::before, .hs.active::before {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  .hs.active .ring {
+    background: var(--navy-700);
+    border-color: var(--navy-700);
+  }
+  .hs.active .num { color: white; }
+
+  /* pulse style */
+  .hs.dot .ring {
+    background: var(--navy-700);
+    border: none;
+    width: 14px; height: 14px;
+    margin: 7px;
+  }
+  .hs.dot .num { display: none; }
+  .hs.dot::after {
+    content: "";
+    position: absolute;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--navy-700);
+    opacity: 0.4;
+    animation: pulse 2.2s ease-out infinite;
+  }
+  @keyframes pulse {
+    0% { transform: scale(1); opacity: 0.5; }
+    100% { transform: scale(2.8); opacity: 0; }
+  }
+  .hs.dot.active .ring { background: var(--teal); }
+  .hs.dot.active::after { background: var(--teal); }
+
+  /* tick (subtle line + label) style */
+  .hs.tick { width: auto; height: auto; }
+  .hs.tick .ring, .hs.tick .num { display: none; }
+  .hs.tick .tick-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--navy-800);
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.6);
+  }
+  .hs.tick.active .tick-dot { background: var(--teal); }
+
+  /* dark-canvas variant */
+  .canvas-card.dark .hs .ring {
+    border-color: var(--teal-soft);
+    background: rgba(15,23,48,0.85);
+  }
+  .canvas-card.dark .hs .num { color: var(--teal-soft); }
+  .canvas-card.dark .hs.active .ring { background: var(--teal); border-color: var(--teal); }
+  .canvas-card.dark .hs.active .num { color: var(--navy-900); }
+  .canvas-card.dark .hs::before { border-color: var(--teal-soft); }
+
+  /* ---------- Leader-line callouts (engraving mode) ---------- */
+  .callouts {
+    position: absolute; inset: 0;
+    pointer-events: none;
+  }
+  .callouts text {
+    font-family: 'Fraunces', serif;
+    font-size: 13px;
+    fill: var(--navy-900);
+    letter-spacing: 0.02em;
+  }
+  .callouts text.latin {
+    font-style: italic;
+    font-size: 11px;
+    fill: var(--ink-mute);
+  }
+  .callouts line { stroke: var(--ink); stroke-width: 0.5; }
+  .callouts circle.tip { fill: var(--ink); }
+  .canvas-card.dark .callouts text { fill: var(--bone); }
+  .canvas-card.dark .callouts text.latin { fill: var(--teal-soft); }
+  .canvas-card.dark .callouts line { stroke: var(--bone-2); }
+  .canvas-card.dark .callouts circle.tip { fill: var(--bone-2); }
+
+  /* ---------- Below: meta strip ---------- */
+  .meta {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .meta-cell {
+    background: var(--bone);
+    padding: 18px 22px;
+  }
+  .meta-cell .k {
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 6px;
+  }
+  .meta-cell .v {
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    color: var(--navy-900);
+    font-weight: 500;
+  }
+
+  /* mode toggle on canvas */
+  .modes {
+    position: absolute;
+    top: 22px; right: 22px;
+    display: flex;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+    z-index: 10;
+  }
+  .modes button {
+    background: transparent;
+    border: 0;
+    padding: 6px 12px;
+    font: inherit;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    cursor: pointer;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .modes button.on {
+    background: var(--navy-800);
+    color: white;
+  }
+  .canvas-card.dark .modes {
+    background: rgba(15,23,48,0.7);
+    border-color: rgba(255,255,255,0.15);
+  }
+  .canvas-card.dark .modes button { color: rgba(255,255,255,0.6); }
+  .canvas-card.dark .modes button.on { background: var(--teal); color: var(--navy-900); }
+
+  /* zoom badge */
+  .zoom-badge {
+    position: absolute;
+    top: 22px; left: 22px;
+    display: flex; align-items: center; gap: 8px;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    z-index: 10;
+  }
+  .zoom-badge .cross {
+    font-family: 'Fraunces', serif;
+    font-size: 13px;
+    color: var(--navy-800);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+  .canvas-card.dark .zoom-badge { color: rgba(255,255,255,0.55); }
+  .canvas-card.dark .zoom-badge .cross { color: var(--teal-soft); }
+
+  /* desc transition */
+  .panel-content {
+    opacity: 1;
+  }
+  @keyframes fade {
+    from { opacity: 0.001; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- top brand bar -->
+  <div class="topbar">
+    <div class="brand">
+      <div class="brand-mark">Oftavision<span class="dot">.</span></div>
+      <div class="brand-sub">Anatomic library</div>
+    </div>
+    <div class="crumbs">
+      <span>Afecțiuni</span>
+      <span class="sep">/</span>
+      <span>Anatomia ochiului</span>
+      <span class="sep">/</span>
+      <strong>Plansa 01 — Secțiune sagitală</strong>
+    </div>
+  </div>
+
+  <!-- title block -->
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Planșa 01 · Tier 1</div>
+      <h1>Anatomia <em>globului ocular</em></h1>
+    </div>
+    <div></div>
+    <div>
+      <div class="plate-no">FIG. I</div>
+      <div class="lede">
+        Secțiune sagitală a ochiului uman drept. Trece cursorul peste fiecare reper anatomic pentru detalii clinice.
+      </div>
+    </div>
+  </div>
+
+  <!-- stage -->
+  <div class="stage">
+
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div>
+      <div class="reg tr"></div>
+      <div class="reg bl"></div>
+      <div class="reg br"></div>
+
+      <div class="zoom-badge">
+        <span class="cross">⌖</span>
+        <span>Mărire 4× · Plan median</span>
+      </div>
+
+      <div class="modes" id="modes">
+        <button class="on" data-mode="interactive">Interactiv</button>
+        <button data-mode="labels">Etichete</button>
+        <button data-mode="clean">Curat</button>
+      </div>
+
+      <!-- the eye SVG -->
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" id="eyeSvg">
+        <defs>
+          <!-- Sclera shading -->
+          <radialGradient id="g-sclera" cx="55%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#fbfcff"/>
+            <stop offset="70%" stop-color="#e6ecf7"/>
+            <stop offset="100%" stop-color="#b6c3dc"/>
+          </radialGradient>
+          <!-- Vitreous body -->
+          <radialGradient id="g-vitreous" cx="50%" cy="50%" r="60%">
+            <stop offset="0%" stop-color="#eef4fc"/>
+            <stop offset="80%" stop-color="#d6e2f3"/>
+            <stop offset="100%" stop-color="#a8bcdd"/>
+          </radialGradient>
+          <!-- Cornea -->
+          <linearGradient id="g-cornea" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#a8d4e3" stop-opacity="0.85"/>
+            <stop offset="50%" stop-color="#d8edf4" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#a8d4e3" stop-opacity="0.85"/>
+          </linearGradient>
+          <!-- Iris radial fibers -->
+          <radialGradient id="g-iris" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#5a86d8"/>
+            <stop offset="60%" stop-color="#1d4ed8"/>
+            <stop offset="100%" stop-color="#0f2e8c"/>
+          </radialGradient>
+          <!-- Lens -->
+          <radialGradient id="g-lens" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+            <stop offset="60%" stop-color="#d4e9f2" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#7fb6cf" stop-opacity="0.9"/>
+          </radialGradient>
+          <!-- Choroid (vascular layer) -->
+          <linearGradient id="g-choroid" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#8c3d2f"/>
+            <stop offset="100%" stop-color="#5e261e"/>
+          </linearGradient>
+          <!-- Retina -->
+          <linearGradient id="g-retina" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#d97a5f"/>
+            <stop offset="100%" stop-color="#a8412f"/>
+          </linearGradient>
+          <!-- Optic nerve -->
+          <linearGradient id="g-nerve" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" stop-color="#e5cfae"/>
+            <stop offset="100%" stop-color="#a17f53"/>
+          </linearGradient>
+
+          <!-- Halftone pattern for shading -->
+          <pattern id="halftone" x="0" y="0" width="3" height="3" patternUnits="userSpaceOnUse">
+            <circle cx="1.5" cy="1.5" r="0.5" fill="#1a1f2e" opacity="0.18"/>
+          </pattern>
+
+          <!-- Hatching pattern -->
+          <pattern id="hatch" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="4" stroke="#1a1f2e" stroke-width="0.4" opacity="0.25"/>
+          </pattern>
+
+          <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="0.5"/>
+          </filter>
+
+          <!-- clip for retina/choroid (inside sclera) -->
+          <clipPath id="clip-globe">
+            <ellipse cx="520" cy="350" rx="240" ry="240"/>
+          </clipPath>
+          <!-- clip for cornea bulge area -->
+          <clipPath id="clip-cornea-region">
+            <path d="M 280,350 Q 245,290 285,235 Q 330,200 380,235 L 380,465 Q 330,500 285,465 Q 245,410 280,350 Z"/>
+          </clipPath>
+        </defs>
+
+        <!-- ============ POSTERIOR LAYERS ============ -->
+        <!-- Choroid (red-brown vascular layer, slightly larger than retina) -->
+        <g clip-path="url(#clip-globe)">
+          <ellipse cx="540" cy="350" rx="232" ry="232" fill="url(#g-choroid)" opacity="0.95"/>
+          <!-- vascular squiggles -->
+          <g stroke="#3d1612" stroke-width="0.7" fill="none" opacity="0.5">
+            <path d="M 380,200 Q 420,250 400,310 Q 380,370 430,420"/>
+            <path d="M 620,180 Q 660,240 640,300 Q 620,360 670,410"/>
+            <path d="M 500,180 Q 510,250 540,300"/>
+            <path d="M 720,260 Q 700,320 730,400"/>
+            <path d="M 460,540 Q 500,510 540,540"/>
+            <path d="M 600,540 Q 640,510 680,540"/>
+          </g>
+        </g>
+
+        <!-- Retina (red-orange inner layer) -->
+        <g clip-path="url(#clip-globe)">
+          <ellipse cx="545" cy="350" rx="222" ry="222" fill="url(#g-retina)" opacity="0.92"/>
+          <!-- texture: subtle radial lines -->
+          <g stroke="#7a2618" stroke-width="0.4" opacity="0.35" fill="none">
+            <path d="M 350,300 Q 400,330 380,360"/>
+            <path d="M 380,420 Q 420,440 400,470"/>
+            <path d="M 700,250 Q 680,300 720,330"/>
+            <path d="M 720,420 Q 700,460 740,490"/>
+            <path d="M 540,160 Q 560,200 530,230"/>
+            <path d="M 540,540 Q 560,510 530,490"/>
+          </g>
+          <!-- macula (slight darker oval near posterior pole) -->
+          <ellipse cx="755" cy="345" rx="22" ry="14" fill="#7a2c20" opacity="0.55"/>
+          <!-- fovea (dark center pinpoint) -->
+          <circle cx="758" cy="346" r="3" fill="#3d140e"/>
+        </g>
+
+        <!-- ============ SCLERA (outer shell) ============ -->
+        <!-- Globe outline, with anterior chamber cut-out region -->
+        <path id="sclera-shape"
+              d="M 290,350
+                 C 290,210 410,140 545,140
+                 C 690,140 780,230 780,350
+                 C 780,470 690,560 545,560
+                 C 410,560 290,490 290,350 Z"
+              fill="url(#g-sclera)"
+              stroke="#3d4868"
+              stroke-width="1.1"/>
+
+        <!-- Sclera meridional tone via halftone overlay -->
+        <path d="M 290,350 C 290,210 410,140 545,140 C 690,140 780,230 780,350 C 780,470 690,560 545,560 C 410,560 290,490 290,350 Z"
+              fill="url(#halftone)" opacity="0.25" pointer-events="none"/>
+
+        <!-- ============ ANTERIOR SEGMENT ============ -->
+        <!-- Anterior chamber (aqueous humor) — clear bulge in front -->
+        <path d="M 290,350
+                 C 285,295 305,250 340,225
+                 L 380,235
+                 L 380,465
+                 L 340,475
+                 C 305,450 285,405 290,350 Z"
+              fill="#f4f7fc" opacity="0.95"/>
+
+        <!-- Cornea (front clear dome) -->
+        <path d="M 340,225 Q 280,310 280,350 Q 280,390 340,475 L 350,470 Q 305,400 305,350 Q 305,300 350,230 Z"
+              fill="url(#g-cornea)" stroke="#3a7a92" stroke-width="1.2"/>
+
+        <!-- Cornea inner surface curve hint -->
+        <path d="M 350,230 Q 305,300 305,350 Q 305,400 350,470"
+              fill="none" stroke="#5f9bb5" stroke-width="0.8" opacity="0.7"/>
+
+        <!-- Iris (top half + bottom half — two triangular cross-sections) -->
+        <!-- Top iris -->
+        <path d="M 380,235 L 380,335 L 425,332 Q 415,290 405,265 Q 395,245 380,235 Z"
+              fill="url(#g-iris)" stroke="#0a1b5c" stroke-width="0.8"/>
+        <!-- Bottom iris -->
+        <path d="M 380,465 L 380,365 L 425,368 Q 415,410 405,435 Q 395,455 380,465 Z"
+              fill="url(#g-iris)" stroke="#0a1b5c" stroke-width="0.8"/>
+
+        <!-- Iris radial fiber detail -->
+        <g stroke="#0a1b5c" stroke-width="0.4" opacity="0.45" fill="none">
+          <line x1="383" y1="245" x2="418" y2="295"/>
+          <line x1="385" y1="275" x2="420" y2="305"/>
+          <line x1="388" y1="305" x2="423" y2="325"/>
+          <line x1="383" y1="455" x2="418" y2="405"/>
+          <line x1="385" y1="425" x2="420" y2="395"/>
+          <line x1="388" y1="395" x2="423" y2="375"/>
+        </g>
+
+        <!-- Pupil opening (gap between iris top and bottom) -->
+        <line x1="425" y1="335" x2="425" y2="365" stroke="#0a1230" stroke-width="0" />
+
+        <!-- ============ LENS (biconvex) ============ -->
+        <!-- Lens body -->
+        <ellipse cx="455" cy="350" rx="42" ry="55" fill="url(#g-lens)" stroke="#4a8aa8" stroke-width="1.1"/>
+        <!-- Lens nucleus (subtle inner ellipse) -->
+        <ellipse cx="455" cy="350" rx="22" ry="32" fill="none" stroke="#6ba2bc" stroke-width="0.6" opacity="0.6"/>
+        <!-- Lens highlight -->
+        <ellipse cx="447" cy="335" rx="6" ry="10" fill="white" opacity="0.6"/>
+
+        <!-- Zonule fibers (suspensory ligaments) -->
+        <g stroke="#a8835f" stroke-width="0.6" opacity="0.85">
+          <line x1="455" y1="295" x2="430" y2="280"/>
+          <line x1="460" y1="298" x2="445" y2="270"/>
+          <line x1="465" y1="302" x2="465" y2="265"/>
+          <line x1="455" y1="405" x2="430" y2="420"/>
+          <line x1="460" y1="402" x2="445" y2="430"/>
+          <line x1="465" y1="398" x2="465" y2="435"/>
+        </g>
+
+        <!-- Ciliary body (small triangle attaching iris/zonule to sclera) -->
+        <path d="M 380,335 L 415,300 L 425,265 L 405,255 Q 385,275 380,335 Z"
+              fill="#5a6a8a" stroke="#2a3a5e" stroke-width="0.6" opacity="0.85"/>
+        <path d="M 380,365 L 415,400 L 425,435 L 405,445 Q 385,425 380,365 Z"
+              fill="#5a6a8a" stroke="#2a3a5e" stroke-width="0.6" opacity="0.85"/>
+
+        <!-- ============ VITREOUS BODY ============ -->
+        <ellipse cx="570" cy="350" rx="195" ry="195" fill="url(#g-vitreous)" opacity="0.7" pointer-events="none"/>
+        <!-- subtle floaters/texture -->
+        <g fill="#7a8aae" opacity="0.18">
+          <circle cx="600" cy="280" r="1.2"/>
+          <circle cx="640" cy="320" r="0.8"/>
+          <circle cx="580" cy="400" r="1"/>
+          <circle cx="660" cy="420" r="0.9"/>
+          <circle cx="540" cy="450" r="1.1"/>
+          <circle cx="700" cy="360" r="0.8"/>
+        </g>
+
+        <!-- ============ OPTIC NERVE ============ -->
+        <!-- Optic disk (where nerve meets retina) -->
+        <ellipse cx="780" cy="378" rx="8" ry="22" fill="#f0d8b0" stroke="#8c6a3e" stroke-width="0.8"/>
+        <!-- Optic nerve trunk -->
+        <path d="M 780,355
+                 L 950,335
+                 L 950,420
+                 L 780,400 Z"
+              fill="url(#g-nerve)" stroke="#7a5e3a" stroke-width="1"/>
+        <!-- Nerve fiber striations -->
+        <g stroke="#7a5e3a" stroke-width="0.4" opacity="0.5">
+          <line x1="785" y1="362" x2="945" y2="345"/>
+          <line x1="785" y1="370" x2="945" y2="358"/>
+          <line x1="785" y1="378" x2="945" y2="378"/>
+          <line x1="785" y1="386" x2="945" y2="395"/>
+          <line x1="785" y1="394" x2="945" y2="408"/>
+        </g>
+        <!-- Central retinal artery line -->
+        <path d="M 870,378 Q 830,378 790,378" fill="none" stroke="#a83838" stroke-width="1.3" opacity="0.85"/>
+
+        <!-- ============ EXTERNAL: muscle stub (superior rectus) ============ -->
+        <path d="M 545,140 Q 555,110 580,90 L 600,98 Q 575,118 565,148 Z"
+              fill="#c97464" stroke="#7a3328" stroke-width="0.7" opacity="0.85"/>
+        <!-- inferior rectus stub -->
+        <path d="M 545,560 Q 555,590 580,610 L 600,602 Q 575,582 565,552 Z"
+              fill="#c97464" stroke="#7a3328" stroke-width="0.7" opacity="0.85"/>
+
+        <!-- conjunctiva line at limbus (top) -->
+        <path d="M 340,225 Q 360,215 385,228" fill="none" stroke="#3d4868" stroke-width="0.7" opacity="0.6"/>
+        <path d="M 340,475 Q 360,485 385,472" fill="none" stroke="#3d4868" stroke-width="0.7" opacity="0.6"/>
+
+        <!-- visual axis dotted line -->
+        <line x1="290" y1="350" x2="780" y2="350" stroke="#1a1f2e" stroke-width="0.4" stroke-dasharray="2 4" opacity="0.45"/>
+        <!-- arrow at left (light entry) -->
+        <g opacity="0.65">
+          <line x1="200" y1="350" x2="275" y2="350" stroke="#1a1f2e" stroke-width="0.7"/>
+          <polygon points="275,350 268,346 268,354" fill="#1a1f2e"/>
+          <text x="170" y="345" font-family="Fraunces, serif" font-style="italic" font-size="11" fill="#4a5168">lumină</text>
+        </g>
+      </svg>
+
+      <!-- Hotspot layer -->
+      <div class="hs-layer" id="hsLayer"></div>
+
+      <!-- Callouts (engraving mode SVG) -->
+      <svg class="callouts" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" id="callouts" style="display:none;"></svg>
+
+      <div class="strip">
+        <span class="num">01</span>
+        <span>Anatomia ochiului · secțiune sagitală</span>
+      </div>
+      <div class="scale-bar">
+        <span>5 mm</span>
+        <span class="bar"></span>
+      </div>
+    </div>
+
+    <!-- side panel -->
+    <aside class="panel">
+      <div class="panel-head">
+        <div class="label">Reper anatomic</div>
+        <div class="index" id="indexNum">— / 12</div>
+      </div>
+
+      <div id="panelContent" class="panel-content">
+        <!-- populated by JS -->
+      </div>
+
+      <div class="related">
+        <div class="related-head">Planșe înrudite</div>
+        <div class="related-list">
+          <div class="related-item">
+            <span>Straturile corneei</span>
+            <span class="arrow">→</span>
+          </div>
+          <div class="related-item">
+            <span>Cristalinul · cataractă</span>
+            <span class="arrow">→</span>
+          </div>
+          <div class="related-item">
+            <span>Macula și retina centrală</span>
+            <span class="arrow">→</span>
+          </div>
+          <div class="related-item">
+            <span>Nervul optic · glaucom</span>
+            <span class="arrow">→</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- meta strip -->
+  <div class="meta">
+    <div class="meta-cell">
+      <div class="k">Plan</div>
+      <div class="v">Sagital median</div>
+    </div>
+    <div class="meta-cell">
+      <div class="k">Diametru antero-posterior</div>
+      <div class="v">≈ 24 mm</div>
+    </div>
+    <div class="meta-cell">
+      <div class="k">Greutate</div>
+      <div class="v">≈ 7,5 g</div>
+    </div>
+    <div class="meta-cell">
+      <div class="k">Volum</div>
+      <div class="v">≈ 6,5 cm³</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===================== DATA & LOGIC ===================== -->
+<script>
+  const PARTS = [
+    {
+      id: "cornee",
+      name: "Cornee",
+      latin: "Cornea",
+      x: 305, y: 350,
+      tags: ["transparentă", "avasculară", "5 straturi"],
+      desc: "<strong>Lentila frontală a ochiului.</strong> Țesut transparent, avascular, care asigură ~⅔ din puterea de focalizare a ochiului. La Oftavision tratăm afecțiunile corneene prin transplant lamelar (DMEK, DSAEK) și penetrant.",
+      stats: [["Grosime centrală", "≈ 540 µm"], ["Putere optică", "+43 D"]]
+    },
+    {
+      id: "camera",
+      name: "Camera anterioară",
+      latin: "Camera anterior bulbi",
+      x: 360, y: 350,
+      tags: ["umoare apoasă"],
+      desc: "Spațiul dintre cornee și iris, plin cu <strong>umoare apoasă</strong>. Drenajul acesteia prin trabeculul scleral este esențial pentru menținerea presiunii intraoculare.",
+      stats: [["Adâncime", "≈ 3,0 mm"], ["pH", "7,4"]]
+    },
+    {
+      id: "iris",
+      name: "Iris",
+      latin: "Iris",
+      x: 405, y: 280,
+      tags: ["pigmentat", "muscular"],
+      desc: "Diafragmul colorat care reglează cantitatea de lumină ce intră în ochi prin <strong>contracția pupilei</strong>. Conține mușchii sfincter și dilatator pupilar.",
+      stats: [["Culoare", "Determinată genetic"], ["Mușchi", "Sfincter + dilatator"]]
+    },
+    {
+      id: "pupila",
+      name: "Pupilă",
+      latin: "Pupilla",
+      x: 425, y: 350,
+      tags: ["diafragm optic"],
+      desc: "Orificiul central al irisului prin care <strong>lumina pătrunde</strong> spre retină. Diametrul variază între 2 și 8 mm în funcție de luminozitate.",
+      stats: [["Diametru", "2–8 mm"], ["Reflex pupilar", "0,2 s"]]
+    },
+    {
+      id: "cristalin",
+      name: "Cristalin",
+      latin: "Lens crystallina",
+      x: 455, y: 350,
+      tags: ["biconvex", "acomodare"],
+      desc: "Lentilă biconvexă transparentă care <strong>focalizează imaginea pe retină</strong> prin acomodare. Opacifierea sa duce la <em>cataractă</em> — operație de rutină la Oftavision.",
+      stats: [["Putere optică", "+19 D"], ["Diametru", "9–10 mm"]]
+    },
+    {
+      id: "ciliar",
+      name: "Corp ciliar",
+      latin: "Corpus ciliare",
+      x: 410, y: 270,
+      tags: ["mușchi acomodator"],
+      desc: "Inelul muscular care, prin contracție, modifică curbura cristalinului pentru <strong>acomodare</strong>. Secretă de asemenea umoarea apoasă.",
+      stats: [["Funcție", "Acomodare"], ["Secreție", "Umoare apoasă"]]
+    },
+    {
+      id: "vitros",
+      name: "Corp vitros",
+      latin: "Corpus vitreum",
+      x: 600, y: 350,
+      tags: ["98% apă", "gel"],
+      desc: "Gelul transparent care umple cavitatea posterioară a ochiului, <strong>menținând forma globului ocular</strong> și permițând trecerea luminii spre retină.",
+      stats: [["Volum", "≈ 4 ml"], ["Compoziție", "98% apă + colagen"]]
+    },
+    {
+      id: "retina",
+      name: "Retină",
+      latin: "Retina",
+      x: 540, y: 540,
+      tags: ["10 straturi", "fotoreceptori"],
+      desc: "Membrana neurosenzorială care <strong>transformă lumina în impuls nervos</strong>. Conține conurile (vedere centrală, color) și bastonașele (vedere periferică, nocturnă).",
+      stats: [["Fotoreceptori", "≈ 130 milioane"], ["Grosime", "0,1–0,5 mm"]]
+    },
+    {
+      id: "macula",
+      name: "Maculă · foveea",
+      latin: "Macula lutea",
+      x: 760, y: 345,
+      tags: ["vedere centrală", "acuitate maximă"],
+      desc: "Zona retinei responsabilă de <strong>vederea centrală fină</strong> și de detalii. În centrul ei, foveea conține exclusiv conuri pentru acuitate maximă.",
+      stats: [["Diametru", "≈ 5,5 mm"], ["Densitate conuri", "199 000/mm²"]]
+    },
+    {
+      id: "coroida",
+      name: "Coroidă",
+      latin: "Choroidea",
+      x: 540, y: 160,
+      tags: ["strat vascular"],
+      desc: "Stratul vascular pigmentat dintre retină și scleră, care <strong>nutreste retina externă</strong> și absoarbe lumina dispersată.",
+      stats: [["Vascularizație", "Coriocapilară"], ["Pigment", "Melanină"]]
+    },
+    {
+      id: "sclera",
+      name: "Scleră",
+      latin: "Sclera",
+      x: 660, y: 540,
+      tags: ["albul ochiului", "fibros"],
+      desc: "Învelișul fibros extern, alb, care <strong>protejează globul ocular</strong> și asigură inserția mușchilor extraoculari.",
+      stats: [["Grosime", "0,3–1,0 mm"], ["Compoziție", "Colagen tip I"]]
+    },
+    {
+      id: "nerv",
+      name: "Nerv optic",
+      latin: "Nervus opticus · CN II",
+      x: 870, y: 378,
+      tags: ["1,2 mil. axoni"],
+      desc: "Cablul de transmisie care <strong>duce informația vizuală</strong> de la retină spre creier. Atrofia sa progresivă caracterizează <em>glaucomul</em>.",
+      stats: [["Axoni", "≈ 1,2 milioane"], ["Lungime", "≈ 50 mm"]]
+    }
+  ];
+
+  // ----- Render hotspots -----
+  const hsLayer = document.getElementById('hsLayer');
+  const SVG_VB = { w: 1000, h: 700 };
+
+  function renderHotspots(style) {
+    hsLayer.innerHTML = '';
+    PARTS.forEach((p, i) => {
+      const el = document.createElement('button');
+      el.className = `hs ${style || ''}`;
+      el.dataset.id = p.id;
+      el.style.left = (p.x / SVG_VB.w * 100) + '%';
+      el.style.top = (p.y / SVG_VB.h * 100) + '%';
+      el.innerHTML = `
+        <span class="ring"></span>
+        <span class="num">${i+1}</span>
+        ${style === 'tick' ? '<span class="tick-dot"></span>' : ''}
+      `;
+      el.addEventListener('click', () => selectPart(p.id));
+      el.addEventListener('mouseenter', () => selectPart(p.id, true));
+      hsLayer.appendChild(el);
+    });
+  }
+
+  // ----- Render callouts (engraving labels) -----
+  const calloutsSvg = document.getElementById('callouts');
+  // pre-defined leader endpoints to keep labels neat
+  const LEADERS = {
+    cornee:    { tx: 60,   ty: 240, anchor: "start" },
+    camera:    { tx: 90,   ty: 380, anchor: "start" },
+    iris:      { tx: 280,  ty: 110, anchor: "middle" },
+    pupila:    { tx: 425,  ty: 90,  anchor: "middle" },
+    cristalin: { tx: 455,  ty: 600, anchor: "middle" },
+    ciliar:    { tx: 240,  ty: 145, anchor: "middle" },
+    vitros:    { tx: 620,  ty: 640, anchor: "middle" },
+    retina:    { tx: 460,  ty: 660, anchor: "end" },
+    macula:    { tx: 880,  ty: 240, anchor: "middle" },
+    coroida:   { tx: 540,  ty: 90,  anchor: "middle" },
+    sclera:    { tx: 750,  ty: 660, anchor: "middle" },
+    nerv:      { tx: 945,  ty: 480, anchor: "end" }
+  };
+
+  function renderCallouts() {
+    let html = '';
+    PARTS.forEach(p => {
+      const L = LEADERS[p.id];
+      if (!L) return;
+      html += `
+        <line x1="${p.x}" y1="${p.y}" x2="${L.tx}" y2="${L.ty}"/>
+        <circle class="tip" cx="${p.x}" cy="${p.y}" r="1.6"/>
+        <text x="${L.tx}" y="${L.ty - 14}" text-anchor="${L.anchor}">${p.name}</text>
+        <text class="latin" x="${L.tx}" y="${L.ty - 1}" text-anchor="${L.anchor}">${p.latin}</text>
+      `;
+    });
+    calloutsSvg.innerHTML = html;
+  }
+
+  // ----- Side panel -----
+  const panelContent = document.getElementById('panelContent');
+  const indexNum = document.getElementById('indexNum');
+
+  function renderPanel(part, idx) {
+    if (!part) {
+      panelContent.innerHTML = `
+        <h2 class="part-name">Anatomia ochiului</h2>
+        <p class="part-latin">Bulbus oculi</p>
+        <p class="part-desc">Treci cursorul peste oricare dintre cele <strong>12 repere</strong> de pe planșă pentru a vedea descrierea clinică, dimensiunile și legăturile cu afecțiunile pe care le tratăm la Oftavision.</p>
+        <div class="part-tags">
+          <span class="tag">12 repere</span>
+          <span class="tag accent">Tier 1 · core</span>
+        </div>
+      `;
+      indexNum.textContent = '— / 12';
+      return;
+    }
+    indexNum.textContent = String(idx+1).padStart(2,'0') + ' / 12';
+    panelContent.innerHTML = `
+      <h2 class="part-name">${part.name}</h2>
+      <p class="part-latin">${part.latin}</p>
+      <div class="part-tags">
+        ${part.tags.map((t,j) => `<span class="tag ${j===0?'accent':''}">${t}</span>`).join('')}
+      </div>
+      <p class="part-desc">${part.desc}</p>
+      <div class="stat-row">
+        ${part.stats.map(([k,v]) => `
+          <div class="stat">
+            <div class="stat-label">${k}</div>
+            <div class="stat-value">${v}</div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+    // re-add animation
+    panelContent.style.animation = 'none';
+    panelContent.offsetHeight; // reflow
+    panelContent.style.animation = '';
+  }
+
+  function selectPart(id, hover) {
+    const idx = PARTS.findIndex(p => p.id === id);
+    document.querySelectorAll('.hs').forEach(el => {
+      el.classList.toggle('active', el.dataset.id === id);
+    });
+    renderPanel(PARTS[idx], idx);
+  }
+
+  // ----- Modes -----
+  const modesEl = document.getElementById('modes');
+  const canvasCard = document.getElementById('canvas');
+  function setMode(mode) {
+    modesEl.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.mode === mode));
+    if (mode === 'interactive') {
+      hsLayer.style.display = '';
+      calloutsSvg.style.display = 'none';
+    } else if (mode === 'labels') {
+      hsLayer.style.display = 'none';
+      calloutsSvg.style.display = '';
+    } else {
+      hsLayer.style.display = 'none';
+      calloutsSvg.style.display = 'none';
+    }
+  }
+  modesEl.addEventListener('click', e => {
+    if (e.target.tagName === 'BUTTON') setMode(e.target.dataset.mode);
+  });
+
+  // ----- Init -----
+  renderHotspots('numbered');
+  renderCallouts();
+  renderPanel(null);
+  // Default selection on load (cristalin = lens, the marquee Oftavision part)
+  setTimeout(() => selectPart('cristalin'), 600);
+</script>
+
+<!-- ===================== TWEAKS ===================== -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+
+<div id="tweaks-root"></div>
+<script type="text/babel">
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "hotspotStyle": "numbered",
+  "palette": "warm",
+  "canvasMode": "light",
+  "lineWeight": 1
+}/*EDITMODE-END*/;
+
+function App() {
+  const [tweaks, setTweak] = useTweaks(TWEAK_DEFAULTS);
+
+  React.useEffect(() => {
+    // hotspot style
+    renderHotspots(tweaks.hotspotStyle);
+    // re-apply current selection highlight
+    const active = document.querySelector('.hs.active');
+    if (active) active.classList.add('active');
+  }, [tweaks.hotspotStyle]);
+
+  React.useEffect(() => {
+    // palette
+    const root = document.documentElement;
+    if (tweaks.palette === 'warm') {
+      root.style.setProperty('--bg', '#f0ece0');
+      root.style.setProperty('--bone', '#fdfcf7');
+      root.style.setProperty('--bone-2', '#f5f1e8');
+      root.style.setProperty('--rule', '#d9d4c4');
+    } else if (tweaks.palette === 'cool') {
+      root.style.setProperty('--bg', '#eaeef5');
+      root.style.setProperty('--bone', '#fbfcfe');
+      root.style.setProperty('--bone-2', '#eef2f8');
+      root.style.setProperty('--rule', '#cdd5e2');
+    } else if (tweaks.palette === 'lavender') {
+      root.style.setProperty('--bg', '#f0f0f8');
+      root.style.setProperty('--bone', '#fcfcff');
+      root.style.setProperty('--bone-2', '#eeeef8');
+      root.style.setProperty('--rule', '#d6d6e8');
+    } else { // mono
+      root.style.setProperty('--bg', '#ededed');
+      root.style.setProperty('--bone', '#ffffff');
+      root.style.setProperty('--bone-2', '#f3f3f3');
+      root.style.setProperty('--rule', '#d8d8d8');
+    }
+  }, [tweaks.palette]);
+
+  React.useEffect(() => {
+    const card = document.getElementById('canvas');
+    card.classList.toggle('dark', tweaks.canvasMode === 'dark');
+  }, [tweaks.canvasMode]);
+
+  React.useEffect(() => {
+    const svg = document.getElementById('eyeSvg');
+    svg.querySelectorAll('[stroke-width]').forEach(el => {
+      const base = parseFloat(el.getAttribute('data-base-sw') || el.getAttribute('stroke-width'));
+      if (!el.getAttribute('data-base-sw')) el.setAttribute('data-base-sw', base);
+      el.setAttribute('stroke-width', (base * tweaks.lineWeight).toFixed(2));
+    });
+  }, [tweaks.lineWeight]);
+
+  return (
+    <TweaksPanel title="Tweaks">
+      <TweakSection label="Stil hotspot">
+        <TweakRadio
+          label="Stil"
+          value={tweaks.hotspotStyle}
+          options={[
+            { value: 'numbered', label: 'Numerotate' },
+            { value: 'dot', label: 'Pulsant' },
+            { value: 'tick', label: 'Subtil' }
+          ]}
+          onChange={v => setTweak('hotspotStyle', v)}
+        />
+      </TweakSection>
+
+      <TweakSection label="Paletă fond">
+        <TweakRadio
+          label="Paletă"
+          value={tweaks.palette}
+          options={[
+            { value: 'lavender', label: 'Brand' },
+            { value: 'warm', label: 'Pergament' },
+            { value: 'cool', label: 'Rece' },
+            { value: 'mono', label: 'Mono' }
+          ]}
+          onChange={v => setTweak('palette', v)}
+        />
+      </TweakSection>
+
+      <TweakSection label="Mod planșă">
+        <TweakRadio
+          label="Mod"
+          value={tweaks.canvasMode}
+          options={[
+            { value: 'light', label: 'Lumină' },
+            { value: 'dark', label: 'Întuneric' }
+          ]}
+          onChange={v => setTweak('canvasMode', v)}
+        />
+      </TweakSection>
+
+      <TweakSection label="Greutate linie">
+        <TweakSlider
+          label="Greutate"
+          value={tweaks.lineWeight}
+          min={0.5} max={2} step={0.1}
+          onChange={v => setTweak('lineWeight', v)}
+        />
+      </TweakSection>
+    </TweaksPanel>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('tweaks-root')).render(<App />);
+</script>
+
+</body>
+</html>

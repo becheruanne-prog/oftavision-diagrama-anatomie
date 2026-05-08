@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transplant de cornee — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 07 — Transplant cornee</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 07 · Tier 1</div><h1>Transplant <em>de cornee</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. VII</div><div class="lede">Cele 3 tipuri de keratoplastie practicate la Oftavision — penetrant, lamelar anterior (DALK), endotelial (DMEK).</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Comparativ · 3 tehnici</span></div>
+
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <linearGradient id="kep" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e6f1f9"/>
+            <stop offset="100%" stop-color="#7fa8d0"/>
+          </linearGradient>
+          <linearGradient id="ked" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#3a6a98"/>
+            <stop offset="100%" stop-color="#1d4080"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Three columns: PK | DALK | DMEK -->
+        <g font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b" font-weight="500" text-anchor="middle">
+          <text x="200" y="130">Keratoplastie penetrantă</text>
+          <text x="500" y="130">DALK · lamelar anterior</text>
+          <text x="800" y="130">DMEK · endotelial</text>
+        </g>
+        <g font-family="Manrope" font-size="10" fill="#7984a3" text-anchor="middle" letter-spacing="2">
+          <text x="200" y="148">PK · ÎNTREAGĂ</text>
+          <text x="500" y="148">PARȚIAL ANTERIOR</text>
+          <text x="800" y="148">PARȚIAL POSTERIOR</text>
+        </g>
+
+        <!-- ============ PK column ============ -->
+        <g transform="translate(70,200)">
+          <!-- Cornea full thickness -->
+          <rect x="0" y="0"   width="260" height="20" fill="#e6f1f9" stroke="#3d4868" stroke-width="0.8"/>
+          <rect x="0" y="20"  width="260" height="20" fill="#a8c8e0" stroke="#3d4868" stroke-width="0.6"/>
+          <rect x="0" y="40"  width="260" height="120" fill="url(#kep)" stroke="#3d4868" stroke-width="0.6"/>
+          <rect x="0" y="160" width="260" height="20" fill="#3a6a98" stroke="#3d4868" stroke-width="0.6"/>
+          <rect x="0" y="180" width="260" height="20" fill="url(#ked)" stroke="#3d4868" stroke-width="0.8"/>
+
+          <!-- Cut marks (full thickness donor button) -->
+          <line x1="80" y1="-5" x2="80" y2="205" stroke="#16306b" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <line x1="180" y1="-5" x2="180" y2="205" stroke="#16306b" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+          <!-- Sutures -->
+          <g stroke="#16306b" stroke-width="1" fill="none">
+            <path d="M 70,0 Q 80,15 90,0"/><path d="M 90,0 Q 100,15 110,0"/>
+            <path d="M 110,0 Q 120,15 130,0"/><path d="M 130,0 Q 140,15 150,0"/>
+            <path d="M 150,0 Q 160,15 170,0"/><path d="M 170,0 Q 180,15 190,0"/>
+          </g>
+
+          <!-- Caption -->
+          <text x="130" y="240" font-family="Fraunces,serif" font-size="11" fill="#3d4868" text-anchor="middle" font-style="italic">se înlocuiesc toate 5 straturi</text>
+          <text x="130" y="270" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle" font-weight="600">Recuperare: 12+ luni</text>
+          <text x="130" y="290" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">Risc respingere: ~ 10–20%</text>
+        </g>
+
+        <!-- ============ DALK column ============ -->
+        <g transform="translate(370,200)">
+          <rect x="0" y="0"   width="260" height="20" fill="#e6f1f9" stroke="#3d4868" stroke-width="0.8"/>
+          <rect x="0" y="20"  width="260" height="20" fill="#a8c8e0" stroke="#3d4868" stroke-width="0.6"/>
+          <rect x="0" y="40"  width="260" height="120" fill="url(#kep)" stroke="#3d4868" stroke-width="0.6"/>
+          <!-- Donor portion (cut on top) -->
+          <rect x="80" y="0" width="100" height="160" fill="none" stroke="#16306b" stroke-width="1.8" stroke-dasharray="4 3"/>
+          <!-- Recipient bed: keep Descemet + endothelium -->
+          <rect x="0" y="160" width="260" height="20" fill="#3a6a98" stroke="#3d4868" stroke-width="0.6"/>
+          <rect x="0" y="180" width="260" height="20" fill="url(#ked)" stroke="#3d4868" stroke-width="0.8"/>
+          <!-- Highlight kept layers -->
+          <rect x="0" y="160" width="260" height="40" fill="none" stroke="#3ba3c7" stroke-width="2"/>
+          <text x="-10" y="185" font-family="Fraunces,serif" font-style="italic" font-size="10" fill="#3ba3c7" text-anchor="end">propriu</text>
+          <!-- Sutures -->
+          <g stroke="#16306b" stroke-width="1" fill="none">
+            <path d="M 70,0 Q 80,15 90,0"/><path d="M 90,0 Q 100,15 110,0"/>
+            <path d="M 110,0 Q 120,15 130,0"/><path d="M 130,0 Q 140,15 150,0"/>
+            <path d="M 150,0 Q 160,15 170,0"/><path d="M 170,0 Q 180,15 190,0"/>
+          </g>
+
+          <text x="130" y="240" font-family="Fraunces,serif" font-size="11" fill="#3d4868" text-anchor="middle" font-style="italic">se păstrează endoteliul propriu</text>
+          <text x="130" y="270" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle" font-weight="600">Recuperare: 6–12 luni</text>
+          <text x="130" y="290" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">Risc respingere: ~ 5%</text>
+        </g>
+
+        <!-- ============ DMEK column ============ -->
+        <g transform="translate(670,200)">
+          <rect x="0" y="0"   width="260" height="20" fill="#e6f1f9" stroke="#3d4868" stroke-width="0.8"/>
+          <rect x="0" y="20"  width="260" height="20" fill="#a8c8e0" stroke="#3d4868" stroke-width="0.6"/>
+          <rect x="0" y="40"  width="260" height="120" fill="url(#kep)" stroke="#3d4868" stroke-width="0.6"/>
+          <!-- Highlight kept anterior -->
+          <rect x="0" y="0" width="260" height="160" fill="none" stroke="#3ba3c7" stroke-width="2"/>
+          <text x="-10" y="80" font-family="Fraunces,serif" font-style="italic" font-size="10" fill="#3ba3c7" text-anchor="end">propriu</text>
+          <!-- Donor: Descemet + endothelium only (very thin) -->
+          <rect x="0" y="160" width="260" height="20" fill="#3a6a98" stroke="#16306b" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <rect x="0" y="180" width="260" height="20" fill="url(#ked)" stroke="#16306b" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <text x="280" y="195" font-family="Fraunces,serif" font-style="italic" font-size="10" fill="#16306b">grefă 15 µm</text>
+
+          <!-- No sutures — air bubble instead -->
+          <g fill="none" stroke="#3ba3c7" stroke-width="0.6">
+            <circle cx="100" cy="100" r="12" opacity="0.5"/>
+            <circle cx="160" cy="80"  r="8"  opacity="0.5"/>
+          </g>
+          <text x="130" y="100" font-family="Fraunces,serif" font-style="italic" font-size="9" fill="#3ba3c7" text-anchor="middle">bulă aer</text>
+
+          <text x="130" y="240" font-family="Fraunces,serif" font-size="11" fill="#3d4868" text-anchor="middle" font-style="italic">doar Descemet + endoteliu</text>
+          <text x="130" y="270" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle" font-weight="600">Recuperare: 1–3 luni</text>
+          <text x="130" y="290" font-family="Manrope" font-size="11" fill="#7984a3" text-anchor="middle">Risc respingere: &lt; 1%</text>
+        </g>
+
+        <!-- Bottom: comparison axis -->
+        <g transform="translate(70, 580)">
+          <line x1="0" y1="0" x2="860" y2="0" stroke="#3d4868" stroke-width="0.8"/>
+          <line x1="0" y1="-5" x2="0" y2="5" stroke="#3d4868"/>
+          <line x1="430" y1="-5" x2="430" y2="5" stroke="#3d4868"/>
+          <line x1="860" y1="-5" x2="860" y2="5" stroke="#3d4868"/>
+          <text x="0" y="22" font-family="Manrope" font-size="10" fill="#7984a3" letter-spacing="1.5">INVAZIV</text>
+          <text x="430" y="22" font-family="Manrope" font-size="10" fill="#7984a3" text-anchor="middle" letter-spacing="1.5">↔</text>
+          <text x="860" y="22" font-family="Manrope" font-size="10" fill="#7984a3" text-anchor="end" letter-spacing="1.5">MINIM-INVAZIV</text>
+        </g>
+      </svg>
+
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">07</span><span>Transplant cornee · 3 tehnici</span></div>
+      <div class="scale-bar"><span>200 µm</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head">
+        <div class="label">Tehnică</div>
+        <div class="index" id="indexNum">— / 04</div>
+      </div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related">
+        <div class="related-head">Planșe înrudite</div>
+        <div class="related-list" id="relatedList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Tehnici Oftavision</div><div class="v">PK · DALK · DMEK</div></div>
+    <div class="meta-cell"><div class="k">Donator</div><div class="v">Bancă cornee</div></div>
+    <div class="meta-cell"><div class="k">Anestezie</div><div class="v">Locală/generală</div></div>
+    <div class="meta-cell"><div class="k">Spitalizare</div><div class="v">1 zi</div></div>
+  </div>
+</div>
+
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'pk', name:'Keratoplastie penetrantă (PK)', latin:'Keratoplastia penetrans', x:200, y:300,
+      tags:['toate straturile','clasic'],
+      desc:'Tehnica clasică — se înlocuiește <strong>întreaga grosime corneeană</strong> printr-un buton donator suturat cu 16 fire. Indicată în cicatrici profunde, perforatii, recidive.',
+      stats:[['Recuperare','12+ luni'],['Suturi','16 fire']] },
+    { id:'dalk', name:'DALK · lamelar anterior', latin:'Deep Anterior Lamellar Keratoplasty', x:500, y:300,
+      tags:['conservă endoteliu'],
+      desc:'Se înlocuiește epiteliul + stroma, dar se <strong>păstrează membrana Descemet și endoteliul propriu</strong>. Risc de respingere mult redus. Indicat în keratoconus.',
+      stats:[['Recuperare','6–12 luni'],['Respingere','~5%']] },
+    { id:'dmek', name:'DMEK · endotelial', latin:'Descemet Membrane Endothelial Keratoplasty', x:800, y:300,
+      tags:['minim-invaziv','15 µm'],
+      desc:'Se înlocuiește <strong>doar Descemet + endoteliul</strong> — o grefă de 15 µm fixată cu o bulă de aer, fără suturi. Standardul modern pentru distrofia Fuchs.',
+      stats:[['Recuperare','1–3 luni'],['Respingere','<1%']] },
+    { id:'comparison', name:'Spectru invaziv', latin:'Algoritm de decizie', x:500, y:580,
+      tags:['minim-invaziv','de la stânga la dreapta'],
+      desc:'Alegerea tehnicii depinde de <strong>care strat este afectat</strong>: anterior → DALK; posterior → DMEK; toată grosimea → PK. Mai puțin țesut înlocuit = recuperare mai rapidă.',
+      stats:[['Decizie','După strat afectat'],['Tendință','Spre minim-invaziv']] }
+  ],
+  related: [
+    { label: 'Straturile corneei', href: 'cornea-layers.html' },
+    { label: 'Anatomia ochiului', href: 'eye-sagittal.html' },
+    { label: 'Keratoconus', href: '#' }
+  ]
+});
+</script>
+</body></html>

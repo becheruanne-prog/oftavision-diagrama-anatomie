@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Straturile corneei — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 02 — Cornee</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 02 · Tier 1</div><h1>Straturile <em>corneei</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. II</div><div class="lede">Secțiune mărită prin cornee — cele 5 straturi histologice care permit vederea clară.</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Mărire 200× · Histologic</span></div>
+
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" id="cornSvg">
+        <defs>
+          <linearGradient id="g-epi" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e6f1f9"/><stop offset="100%" stop-color="#b8d8eb"/>
+          </linearGradient>
+          <linearGradient id="g-bow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#a8c8e0"/><stop offset="100%" stop-color="#8eb5d3"/>
+          </linearGradient>
+          <linearGradient id="g-stroma" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#7fa8d0"/><stop offset="50%" stop-color="#6090c0"/><stop offset="100%" stop-color="#5080b0"/>
+          </linearGradient>
+          <linearGradient id="g-desc" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#3a6a98"/><stop offset="100%" stop-color="#2a5088"/>
+          </linearGradient>
+          <linearGradient id="g-endo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1d4080"/><stop offset="100%" stop-color="#0f2860"/>
+          </linearGradient>
+          <pattern id="strom-fibers" x="0" y="0" width="40" height="6" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="3" x2="40" y2="3" stroke="#3d5878" stroke-width="0.4" opacity="0.4"/>
+          </pattern>
+        </defs>
+
+        <!-- Outside (tear film + air) -->
+        <rect x="120" y="60" width="760" height="40" fill="#eaf4f8" opacity="0.5"/>
+        <text x="140" y="85" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#7984a3">Film lacrimal · aer</text>
+
+        <!-- Layer 1: Epithelium (50µm) -->
+        <rect x="120" y="100" width="760" height="60" fill="url(#g-epi)" stroke="#3d4868" stroke-width="0.8"/>
+        <!-- Epithelial cells -->
+        <g fill="none" stroke="#5a86b8" stroke-width="0.6" opacity="0.6">
+          <ellipse cx="180" cy="115" rx="22" ry="6"/>
+          <ellipse cx="240" cy="115" rx="22" ry="6"/>
+          <ellipse cx="300" cy="115" rx="22" ry="6"/>
+          <ellipse cx="360" cy="115" rx="22" ry="6"/>
+          <ellipse cx="420" cy="115" rx="22" ry="6"/>
+          <ellipse cx="480" cy="115" rx="22" ry="6"/>
+          <ellipse cx="540" cy="115" rx="22" ry="6"/>
+          <ellipse cx="600" cy="115" rx="22" ry="6"/>
+          <ellipse cx="660" cy="115" rx="22" ry="6"/>
+          <ellipse cx="720" cy="115" rx="22" ry="6"/>
+          <ellipse cx="780" cy="115" rx="22" ry="6"/>
+          <ellipse cx="840" cy="115" rx="22" ry="6"/>
+        </g>
+        <g fill="#5a86b8" opacity="0.45">
+          <circle cx="180" cy="135" r="3"/><circle cx="220" cy="135" r="3"/><circle cx="260" cy="135" r="3"/>
+          <circle cx="300" cy="135" r="3"/><circle cx="340" cy="135" r="3"/><circle cx="380" cy="135" r="3"/>
+          <circle cx="420" cy="135" r="3"/><circle cx="460" cy="135" r="3"/><circle cx="500" cy="135" r="3"/>
+          <circle cx="540" cy="135" r="3"/><circle cx="580" cy="135" r="3"/><circle cx="620" cy="135" r="3"/>
+          <circle cx="660" cy="135" r="3"/><circle cx="700" cy="135" r="3"/><circle cx="740" cy="135" r="3"/>
+          <circle cx="780" cy="135" r="3"/><circle cx="820" cy="135" r="3"/>
+        </g>
+        <g fill="#5a86b8" opacity="0.55">
+          <ellipse cx="180" cy="150" rx="18" ry="4"/><ellipse cx="240" cy="150" rx="18" ry="4"/>
+          <ellipse cx="300" cy="150" rx="18" ry="4"/><ellipse cx="360" cy="150" rx="18" ry="4"/>
+          <ellipse cx="420" cy="150" rx="18" ry="4"/><ellipse cx="480" cy="150" rx="18" ry="4"/>
+          <ellipse cx="540" cy="150" rx="18" ry="4"/><ellipse cx="600" cy="150" rx="18" ry="4"/>
+          <ellipse cx="660" cy="150" rx="18" ry="4"/><ellipse cx="720" cy="150" rx="18" ry="4"/>
+          <ellipse cx="780" cy="150" rx="18" ry="4"/><ellipse cx="840" cy="150" rx="18" ry="4"/>
+        </g>
+
+        <!-- Layer 2: Bowman's (10µm) -->
+        <rect x="120" y="160" width="760" height="20" fill="url(#g-bow)" stroke="#3d4868" stroke-width="0.6"/>
+
+        <!-- Layer 3: Stroma (500µm — biggest) -->
+        <rect x="120" y="180" width="760" height="320" fill="url(#g-stroma)" stroke="#3d4868" stroke-width="0.8"/>
+        <rect x="120" y="180" width="760" height="320" fill="url(#strom-fibers)"/>
+        <!-- Keratocytes -->
+        <g fill="#0f2860" opacity="0.5">
+          <ellipse cx="220" cy="250" rx="6" ry="2.5"/>
+          <ellipse cx="380" cy="280" rx="6" ry="2.5"/>
+          <ellipse cx="560" cy="240" rx="6" ry="2.5"/>
+          <ellipse cx="720" cy="290" rx="6" ry="2.5"/>
+          <ellipse cx="280" cy="350" rx="6" ry="2.5"/>
+          <ellipse cx="500" cy="370" rx="6" ry="2.5"/>
+          <ellipse cx="650" cy="340" rx="6" ry="2.5"/>
+          <ellipse cx="820" cy="380" rx="6" ry="2.5"/>
+          <ellipse cx="200" cy="430" rx="6" ry="2.5"/>
+          <ellipse cx="420" cy="450" rx="6" ry="2.5"/>
+          <ellipse cx="620" cy="430" rx="6" ry="2.5"/>
+          <ellipse cx="780" cy="460" rx="6" ry="2.5"/>
+        </g>
+        <!-- Lamellae texture -->
+        <g stroke="#3d5878" stroke-width="0.5" opacity="0.3" fill="none">
+          <path d="M 120,220 Q 500,225 880,220"/>
+          <path d="M 120,260 Q 500,255 880,260"/>
+          <path d="M 120,300 Q 500,305 880,300"/>
+          <path d="M 120,340 Q 500,335 880,340"/>
+          <path d="M 120,380 Q 500,385 880,380"/>
+          <path d="M 120,420 Q 500,415 880,420"/>
+          <path d="M 120,460 Q 500,465 880,460"/>
+        </g>
+
+        <!-- Layer 4: Descemet (10µm) -->
+        <rect x="120" y="500" width="760" height="20" fill="url(#g-desc)" stroke="#3d4868" stroke-width="0.6"/>
+
+        <!-- Layer 5: Endothelium (5µm) -->
+        <rect x="120" y="520" width="760" height="40" fill="url(#g-endo)" stroke="#3d4868" stroke-width="0.8"/>
+        <!-- hexagonal cells hint -->
+        <g stroke="#8ec7d9" stroke-width="0.5" fill="none" opacity="0.55">
+          <line x1="160" y1="540" x2="200" y2="540"/><line x1="200" y1="540" x2="220" y2="525"/>
+          <line x1="220" y1="525" x2="260" y2="525"/><line x1="260" y1="525" x2="280" y2="540"/>
+          <line x1="280" y1="540" x2="320" y2="540"/><line x1="320" y1="540" x2="340" y2="525"/>
+          <line x1="340" y1="525" x2="380" y2="525"/><line x1="380" y1="525" x2="400" y2="540"/>
+          <line x1="400" y1="540" x2="440" y2="540"/><line x1="440" y1="540" x2="460" y2="525"/>
+          <line x1="460" y1="525" x2="500" y2="525"/><line x1="500" y1="525" x2="520" y2="540"/>
+          <line x1="520" y1="540" x2="560" y2="540"/><line x1="560" y1="540" x2="580" y2="525"/>
+          <line x1="580" y1="525" x2="620" y2="525"/><line x1="620" y1="525" x2="640" y2="540"/>
+          <line x1="640" y1="540" x2="680" y2="540"/><line x1="680" y1="540" x2="700" y2="525"/>
+          <line x1="700" y1="525" x2="740" y2="525"/><line x1="740" y1="525" x2="760" y2="540"/>
+          <line x1="760" y1="540" x2="800" y2="540"/><line x1="800" y1="540" x2="820" y2="525"/>
+          <line x1="820" y1="525" x2="860" y2="525"/>
+          <line x1="200" y1="540" x2="220" y2="555"/><line x1="220" y1="555" x2="260" y2="555"/>
+          <line x1="260" y1="555" x2="280" y2="540"/>
+          <line x1="320" y1="540" x2="340" y2="555"/><line x1="340" y1="555" x2="380" y2="555"/>
+          <line x1="380" y1="555" x2="400" y2="540"/>
+          <line x1="440" y1="540" x2="460" y2="555"/><line x1="460" y1="555" x2="500" y2="555"/>
+          <line x1="500" y1="555" x2="520" y2="540"/>
+          <line x1="560" y1="540" x2="580" y2="555"/><line x1="580" y1="555" x2="620" y2="555"/>
+          <line x1="620" y1="555" x2="640" y2="540"/>
+          <line x1="680" y1="540" x2="700" y2="555"/><line x1="700" y1="555" x2="740" y2="555"/>
+          <line x1="740" y1="555" x2="760" y2="540"/>
+          <line x1="800" y1="540" x2="820" y2="555"/><line x1="820" y1="555" x2="860" y2="555"/>
+        </g>
+
+        <!-- Aqueous humor below -->
+        <rect x="120" y="560" width="760" height="40" fill="#eef4fc" opacity="0.6"/>
+        <text x="140" y="585" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#7984a3">Cameră anterioară · umoare apoasă</text>
+
+        <!-- Side scale ruler -->
+        <g stroke="#3d4868" stroke-width="0.7" fill="none">
+          <line x1="80" y1="100" x2="80" y2="560"/>
+          <line x1="75" y1="100" x2="85" y2="100"/>
+          <line x1="75" y1="160" x2="85" y2="160"/>
+          <line x1="75" y1="180" x2="85" y2="180"/>
+          <line x1="75" y1="500" x2="85" y2="500"/>
+          <line x1="75" y1="520" x2="85" y2="520"/>
+          <line x1="75" y1="560" x2="85" y2="560"/>
+        </g>
+        <g font-family="Fraunces,serif" font-size="10" fill="#7984a3" font-style="italic" text-anchor="end">
+          <text x="68" y="135">50 µm</text>
+          <text x="68" y="174">10 µm</text>
+          <text x="68" y="343">500 µm</text>
+          <text x="68" y="514">10 µm</text>
+          <text x="68" y="544">5 µm</text>
+        </g>
+      </svg>
+
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">02</span><span>Straturile corneei · histologic</span></div>
+      <div class="scale-bar"><span>100 µm</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head">
+        <div class="label">Strat anatomic</div>
+        <div class="index" id="indexNum">— / 05</div>
+      </div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related">
+        <div class="related-head">Planșe înrudite</div>
+        <div class="related-list" id="relatedList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Grosime totală</div><div class="v">≈ 540 µm</div></div>
+    <div class="meta-cell"><div class="k">Diametru</div><div class="v">≈ 11,5 mm</div></div>
+    <div class="meta-cell"><div class="k">Putere optică</div><div class="v">+43 D</div></div>
+    <div class="meta-cell"><div class="k">Vascularizație</div><div class="v">Avasculară</div></div>
+  </div>
+</div>
+
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'epi', name:'Epiteliu', latin:'Epithelium corneae', x:500, y:130,
+      tags:['regenerabil','5–6 straturi'],
+      desc:'Stratul cel mai superficial, format din celule epiteliale stratificate. Se <strong>regenerează complet în 7 zile</strong> și protejează corneea de microbi și traume.',
+      stats:[['Grosime','≈ 50 µm'],['Regenerare','7 zile']] },
+    { id:'bow', name:'Membrana Bowman', latin:'Lamina limitans anterior', x:500, y:170,
+      tags:['colagen','nu se regenerează'],
+      desc:'Strat acelular de colagen care protejează stroma. <strong>Nu se regenerează</strong> dacă este lezat — orice cicatrice rămâne permanentă.',
+      stats:[['Grosime','≈ 10 µm'],['Compoziție','Colagen']] },
+    { id:'stroma', name:'Stromă', latin:'Substantia propria', x:500, y:340,
+      tags:['90% din grosime','transparentă'],
+      desc:'Stratul cel mai gros, reprezentând <strong>90% din grosimea corneei</strong>. Lamele paralele de colagen aranjate ortogonal asigură transparența perfectă.',
+      stats:[['Grosime','≈ 500 µm'],['Lamele','200–250']] },
+    { id:'desc', name:'Membrana Descemet', latin:'Lamina limitans posterior', x:500, y:510,
+      tags:['bazală endotelială'],
+      desc:'Membrana bazală pe care se așează endoteliul. <strong>Crește în grosime cu vârsta</strong>. La transplant DMEK doar acest strat + endoteliul sunt înlocuite.',
+      stats:[['Grosime','≈ 10 µm'],['Crește','Cu vârsta']] },
+    { id:'endo', name:'Endoteliu', latin:'Endothelium corneae', x:500, y:540,
+      tags:['NU se regenerează','pompă de apă'],
+      desc:'Stratul intern, format din celule hexagonale care <strong>pompează apa în afara stromei</strong> menținând transparența. Se reduce cu vârsta — sub 500 cel/mm² apare edemul corneean.',
+      stats:[['Densitate','3000–6000/mm²'],['Critic','< 500/mm²']] }
+  ],
+  related: [
+    { label: 'Anatomia ochiului', href: 'eye-sagittal.html' },
+    { label: 'Transplant cornee · DMEK', href: '#' },
+    { label: 'Keratoconus', href: '#' },
+    { label: 'Cristalinul', href: 'lens.html' }
+  ]
+});
+</script>
+</body></html>

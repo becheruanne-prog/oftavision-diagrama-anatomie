@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ro"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cristalin artificial (IOL) — Oftavision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">Oftavision<span class="dot">.</span></div><div class="brand-sub">Anatomic library</div></div>
+    <div class="crumbs"><a href="index.html">Bibliotecă</a><span class="sep">/</span><strong>Planșa 08 — IOL</strong></div>
+  </div>
+
+  <div class="hero">
+    <div><div class="eyebrow">Planșa 08 · Tier 1</div><h1>Cristalin <em>artificial</em></h1></div>
+    <div></div>
+    <div><div class="plate-no">FIG. VIII</div><div class="lede">Implantul intraocular care înlocuiește cristalinul natural — anatomie și tipuri.</div></div>
+  </div>
+
+  <div class="stage">
+    <div class="canvas-card" id="canvas">
+      <div class="reg tl"></div><div class="reg tr"></div><div class="reg bl"></div><div class="reg br"></div>
+      <div class="zoom-badge"><span class="cross">⌖</span><span>Mărire 6× · Plan ax</span></div>
+
+      <svg class="eye-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <radialGradient id="iol-optic" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+            <stop offset="60%" stop-color="#d4e9f2" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#7fb6cf" stop-opacity="0.85"/>
+          </radialGradient>
+          <linearGradient id="cap-bag" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#e6ecf7" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#a8b8d2" stop-opacity="0.7"/>
+          </linearGradient>
+        </defs>
+
+        <!-- ============ Main IOL diagram (left half) ============ -->
+        <g transform="translate(0,0)">
+          <!-- Capsular bag outline -->
+          <ellipse cx="280" cy="350" rx="170" ry="110" fill="url(#cap-bag)" stroke="#5a86b8" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+          <!-- IOL haptics (the curving wings) -->
+          <g fill="none" stroke="#16306b" stroke-width="2">
+            <path d="M 280,255 Q 130,250 110,310 Q 100,340 130,355"/>
+            <path d="M 280,445 Q 430,450 450,390 Q 460,360 430,345"/>
+          </g>
+
+          <!-- IOL optic (lens disc) -->
+          <ellipse cx="280" cy="350" rx="80" ry="80" fill="url(#iol-optic)" stroke="#3a7a92" stroke-width="1.5"/>
+          <!-- Edge bevel -->
+          <ellipse cx="280" cy="350" rx="76" ry="76" fill="none" stroke="#5a86b8" stroke-width="0.6" opacity="0.7"/>
+          <!-- Highlight -->
+          <ellipse cx="245" cy="320" rx="14" ry="22" fill="white" opacity="0.55"/>
+          <ellipse cx="240" cy="312" rx="6"  ry="10" fill="white" opacity="0.85"/>
+
+          <!-- Subtle aspheric rings -->
+          <g fill="none" stroke="#5a86b8" stroke-width="0.4" opacity="0.4">
+            <circle cx="280" cy="350" r="60"/>
+            <circle cx="280" cy="350" r="40"/>
+            <circle cx="280" cy="350" r="20"/>
+          </g>
+
+          <!-- Captions -->
+          <text x="280" y="510" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#16306b" text-anchor="middle">Cristalin artificial în sacul capsular</text>
+        </g>
+
+        <!-- ============ IOL types (right half) ============ -->
+        <g transform="translate(560,180)" font-family="Fraunces,serif" font-size="13" fill="#16306b">
+          <text x="0" y="0" font-style="italic">Tipuri de implant</text>
+
+          <!-- Monofocal -->
+          <g transform="translate(0,30)">
+            <ellipse cx="40" cy="40" rx="40" ry="40" fill="url(#iol-optic)" stroke="#3a7a92"/>
+            <ellipse cx="35" cy="30" rx="6" ry="10" fill="white" opacity="0.7"/>
+            <text x="100" y="30" font-family="Fraunces,serif" font-size="14" font-weight="500">Monofocal</text>
+            <text x="100" y="48" font-family="Manrope" font-size="11" fill="#7984a3">Un singur focus — distanță sau aproape</text>
+            <text x="100" y="64" font-family="Manrope" font-size="11" fill="#7984a3">Standard · necesită ochelari complementari</text>
+          </g>
+
+          <!-- Multifocal -->
+          <g transform="translate(0,130)">
+            <ellipse cx="40" cy="40" rx="40" ry="40" fill="url(#iol-optic)" stroke="#3a7a92"/>
+            <g fill="none" stroke="#3ba3c7" stroke-width="0.8" opacity="0.85">
+              <circle cx="40" cy="40" r="12"/>
+              <circle cx="40" cy="40" r="22"/>
+              <circle cx="40" cy="40" r="32"/>
+            </g>
+            <text x="100" y="30" font-family="Fraunces,serif" font-size="14" font-weight="500">Multifocal</text>
+            <text x="100" y="48" font-family="Manrope" font-size="11" fill="#7984a3">Mai multe zone optice concentrice</text>
+            <text x="100" y="64" font-family="Manrope" font-size="11" fill="#7984a3">Vedere aproape + departe fără ochelari</text>
+          </g>
+
+          <!-- Toric -->
+          <g transform="translate(0,230)">
+            <ellipse cx="40" cy="40" rx="40" ry="40" fill="url(#iol-optic)" stroke="#3a7a92"/>
+            <line x1="10" y1="60" x2="70" y2="20" stroke="#3ba3c7" stroke-width="1.5"/>
+            <text x="100" y="30" font-family="Fraunces,serif" font-size="14" font-weight="500">Toric</text>
+            <text x="100" y="48" font-family="Manrope" font-size="11" fill="#7984a3">Corectează și astigmatismul</text>
+            <text x="100" y="64" font-family="Manrope" font-size="11" fill="#7984a3">Aliniat pe axa cilindrului cornean</text>
+          </g>
+
+          <!-- EDOF -->
+          <g transform="translate(0,330)">
+            <ellipse cx="40" cy="40" rx="40" ry="40" fill="url(#iol-optic)" stroke="#3a7a92"/>
+            <ellipse cx="40" cy="40" rx="32" ry="20" fill="none" stroke="#3ba3c7" stroke-width="0.8" opacity="0.85"/>
+            <ellipse cx="40" cy="40" rx="22" ry="14" fill="none" stroke="#3ba3c7" stroke-width="0.8" opacity="0.85"/>
+            <text x="100" y="30" font-family="Fraunces,serif" font-size="14" font-weight="500">EDOF · profunzime extinsă</text>
+            <text x="100" y="48" font-family="Manrope" font-size="11" fill="#7984a3">Continuum focal de la intermediar la distanță</text>
+            <text x="100" y="64" font-family="Manrope" font-size="11" fill="#7984a3">Mai puține halouri decât multifocal</text>
+          </g>
+        </g>
+      </svg>
+
+      <div class="hs-layer" id="hsLayer"></div>
+      <div class="strip"><span class="num">08</span><span>Cristalin intraocular · IOL</span></div>
+      <div class="scale-bar"><span>2 mm</span><span class="bar"></span></div>
+    </div>
+
+    <aside class="panel">
+      <div class="panel-head">
+        <div class="label">Component IOL</div>
+        <div class="index" id="indexNum">— / 05</div>
+      </div>
+      <div id="panelContent" class="panel-content"></div>
+      <div class="related">
+        <div class="related-head">Planșe înrudite</div>
+        <div class="related-list" id="relatedList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="meta">
+    <div class="meta-cell"><div class="k">Material</div><div class="v">Acrilat hidrofob</div></div>
+    <div class="meta-cell"><div class="k">Diametru optică</div><div class="v">6,0 mm</div></div>
+    <div class="meta-cell"><div class="k">Diametru total</div><div class="v">12,5–13 mm</div></div>
+    <div class="meta-cell"><div class="k">Durata de viață</div><div class="v">Permanentă</div></div>
+  </div>
+</div>
+
+<script src="plate.js"></script>
+<script>
+OftaPlate.init({
+  parts: [
+    { id:'optic', name:'Optica', latin:'Pars optica', x:280, y:350,
+      tags:['6 mm','dioptric'],
+      desc:'Discul central refractiv — <strong>echivalentul cristalinului natural</strong>. Putere calculată preoperator pe baza biometriei (lungime axială + keratometrie).',
+      stats:[['Diametru','6,0 mm'],['Putere','+10 până la +30 D']] },
+    { id:'haptic', name:'Haptici', latin:'Haptica', x:130, y:340,
+      tags:['fixare','curbate'],
+      desc:'Cele două brațe elastice care <strong>fixează implantul în sacul capsular</strong> sub tensiune. Forme variate (C, J, plate-haptic) pentru stabilitate.',
+      stats:[['Forme','C / J / plate'],['Material','Acrilat']] },
+    { id:'bag', name:'Sac capsular', latin:'Saccus capsularis', x:280, y:255,
+      tags:['propriu','rezidual'],
+      desc:'Capsula reziduală a cristalinului propriu, păstrată după extracția nucleului. <strong>Adăpostește implantul</strong> și îl izolează de restul ochiului.',
+      stats:[['Origine','Capsulă proprie'],['Funcție','Învelitoare IOL']] },
+    { id:'mono', name:'Monofocal', latin:'IOL monofocalis', x:600, y:220,
+      tags:['standard','un focus'],
+      desc:'Un singur punct de focalizare. <strong>Standardul de bază</strong> — cea mai bună calitate a vederii dar necesită ochelari pentru aproape (sau invers).',
+      stats:[['Vedere','Departe SAU aproape'],['Ochelari','Da, parțial']] },
+    { id:'multi', name:'Premium · multifocal/EDOF', latin:'IOL multifocalis · EDOF', x:600, y:430,
+      tags:['premium','vedere completă'],
+      desc:'Implanturi cu <strong>mai multe focare</strong> sau profunzime extinsă (EDOF). Permit independență de ochelari pentru majoritatea activităților zilnice.',
+      stats:[['Vedere','Departe + intermediar + aproape'],['Ochelari','Rar']] }
+  ],
+  related: [
+    { label: 'Cristalinul natural', href: 'lens.html' },
+    { label: 'Anatomia ochiului', href: 'eye-sagittal.html' },
+    { label: 'Cataractă · stadii', href: '#' }
+  ]
+});
+</script>
+</body></html>
